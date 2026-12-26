@@ -1,0 +1,46 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "security_monitor": {
+   "tris": 3172,
+   "materials": [
+    "iron_black",
+    "screen_crt",
+    "brass_aged",
+    "metal_painted",
+    "paper_old",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.15,
+   0.25
+  ]
+ },
+ "size_m": {
+  "width_x": 0.52,
+  "height_y": 0.3,
+  "depth_z": 0.318
+ },
+ "aabb_godot": {
+  "min": [
+   -0.26,
+   0.0,
+   -0.203
+  ],
+  "max": [
+   0.26,
+   0.3,
+   0.115
+  ]
+ },
+ "triangles": 3172,
+ "collision": false,
+ "notes": {
+  "screens": "two screen_crt quads in one object, each with its own full 0..1 UV; for wall use put it on a bracket shelf"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "room": "stair_deep",
+ "markers": [
+  {
+   "name": "mk_puddle_01",
+   "room": "stair_deep",
+   "kind": "puddle",
+   "position": [
+    0.5,
+    -12.0,
+    -101.0
+   ],
+   "radius": 0.6
+  },
+  {
+   "name": "mk_light_01",
+   "room": "stair_deep",
+   "kind": "light",
+   "position": [
+    0,
+    -4.9,
+    -94.1
+   ],
+   "note": "last lamp of the house"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "stair",
+   "x": [
+    -1.6,
+    1.6
+   ],
+   "z": [
+    -101.6,
+    -93.6
+   ],
+   "floor": -8,
+   "note": "keep open"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "photo_loose": {
+   "tris": 344,
+   "materials": [
+    "paper_old",
+    "photo_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.1,
+  "height_y": 0.004,
+  "depth_z": 0.14
+ },
+ "aabb_godot": {
+  "min": [
+   -0.05,
+   0.001,
+   -0.07
+  ],
+  "max": [
+   0.05,
+   0.004,
+   0.07
+  ]
+ },
+ "triangles": 344,
+ "collision": false
+}

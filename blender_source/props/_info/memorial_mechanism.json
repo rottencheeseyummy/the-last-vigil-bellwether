@@ -1,0 +1,100 @@
+{
+ "category": "mechanism",
+ "mount": "floor",
+ "objects": {
+  "memorial_mechanism": {
+   "tris": 19222,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "iron_black",
+    "brass_aged",
+    "ceramic",
+    "engraving_dark"
+   ]
+  },
+  "gear_a": {
+   "tris": 2732,
+   "materials": [
+    "brass_aged",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    -0.2,
+    0.78,
+    0.045
+   ],
+   "motion": "turns about local Z (Godot); 48 teeth"
+  },
+  "gear_b": {
+   "tris": 2022,
+   "materials": [
+    "brass_aged",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.1749,
+    0.9793,
+    0.045
+   ],
+   "motion": "turns about local Z (Godot); 30 teeth"
+  },
+  "gear_c": {
+   "tris": 1568,
+   "materials": [
+    "brass_aged",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.2122,
+    1.2445,
+    0.045
+   ],
+   "motion": "turns about local Z (Godot); 20 teeth"
+  },
+  "crank": {
+   "tris": 790,
+   "materials": [
+    "iron_black",
+    "wood_panel"
+   ],
+   "pivot_godot": [
+    0.632,
+    0.62,
+    0.02
+   ],
+   "motion": "turns about local X (Godot); handle points up as modelled"
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   1.35,
+   0.1
+  ],
+  "mk_relic": [
+   0.0,
+   1.78,
+   0.1
+  ]
+ },
+ "size_m": {
+  "width_x": 1.444,
+  "height_y": 1.863,
+  "depth_z": 0.616
+ },
+ "aabb_godot": {
+  "min": [
+   -0.668,
+   0.0,
+   -0.308
+  ],
+  "max": [
+   0.776,
+   1.863,
+   0.308
+  ]
+ },
+ "triangles": 26334,
+ "collision": true
+}

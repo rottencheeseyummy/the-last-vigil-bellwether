@@ -1,0 +1,50 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "mirror_large": {
+   "tris": 8212,
+   "materials": [
+    "wood_panel",
+    "timber_rot",
+    "engraving_dark",
+    "brass_aged"
+   ]
+  },
+  "glass": {
+   "tris": 180,
+   "materials": [
+    "glass_clear"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.98,
+    -0.0
+   ],
+   "motion": "separate pane; tilted -7 degrees with the frame"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.854,
+  "height_y": 1.826,
+  "depth_z": 0.5
+ },
+ "aabb_godot": {
+  "min": [
+   -0.427,
+   -0.002,
+   -0.25
+  ],
+  "max": [
+   0.427,
+   1.825,
+   0.25
+  ]
+ },
+ "triangles": 8392,
+ "collision": true,
+ "notes": {
+  "glass_plane": "director can put a mirror/viewport material on \"glass\"; the board behind it is engraving_dark"
+ }
+}

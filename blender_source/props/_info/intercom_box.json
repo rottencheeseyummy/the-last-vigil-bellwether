@@ -1,0 +1,46 @@
+{
+ "category": "office",
+ "mount": "wall",
+ "objects": {
+  "intercom_box": {
+   "tris": 3960,
+   "materials": [
+    "wood_panel",
+    "brass_aged",
+    "velvet_black",
+    "ceramic",
+    "paper_old",
+    "engraving_dark",
+    "iron_rust",
+    "bulb_warm",
+    "iron_black"
+   ]
+  }
+ },
+ "markers": {
+  "mk_speaker": [
+   0.0,
+   0.062,
+   0.06
+  ]
+ },
+ "size_m": {
+  "width_x": 0.22,
+  "height_y": 0.47,
+  "depth_z": 0.067
+ },
+ "aabb_godot": {
+  "min": [
+   -0.11,
+   -0.16,
+   -0.0
+  ],
+  "max": [
+   0.11,
+   0.31,
+   0.067
+  ]
+ },
+ "triangles": 3960,
+ "collision": false
+}

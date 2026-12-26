@@ -1,0 +1,37 @@
+{
+ "category": "archive",
+ "mount": "floor",
+ "objects": {
+  "card_catalog": {
+   "tris": 17236,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "brass_aged",
+    "paper_old",
+    "engraving_dark",
+    "wood_floor"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.044,
+  "height_y": 1.254,
+  "depth_z": 0.618
+ },
+ "aabb_godot": {
+  "min": [
+   -0.522,
+   0.0,
+   -0.262
+  ],
+  "max": [
+   0.522,
+   1.254,
+   0.356
+  ]
+ },
+ "triangles": 17236,
+ "collision": true
+}

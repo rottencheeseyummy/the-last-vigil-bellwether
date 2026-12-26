@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/tile_checker_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/tile_checker_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/tile_checker_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/tile_checker_height.png" id="6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/tex_height = ExtResource("6")
+shader_parameter/detile_mode = 3
+shader_parameter/detile_cells = Vector2(10, 10)
+shader_parameter/detile_keep_parity = true
+shader_parameter/detile_flip = true
+shader_parameter/macro_albedo = 0.26
+shader_parameter/macro_roughness = 0.09
+shader_parameter/specular_level = 0.5
+shader_parameter/dust_amount = 0.22
+shader_parameter/wear_color = Color(0.549, 0.498, 0.4118, 1)
+shader_parameter/porosity = 0.3
+shader_parameter/cell_tone_variation = 0.06
+shader_parameter/tint = Color(0.8941, 0.8706, 0.8235, 1)

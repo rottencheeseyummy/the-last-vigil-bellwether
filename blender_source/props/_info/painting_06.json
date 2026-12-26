@@ -1,0 +1,41 @@
+{
+ "category": "entrance",
+ "mount": "wall",
+ "objects": {
+  "painting_06": {
+   "tris": 7816,
+   "materials": [
+    "wood_panel",
+    "painting_06",
+    "timber_rot"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.898,
+  "height_y": 1.148,
+  "depth_z": 0.057
+ },
+ "aabb_godot": {
+  "min": [
+   -0.449,
+   -0.574,
+   -0.0
+  ],
+  "max": [
+   0.449,
+   0.574,
+   0.057
+  ]
+ },
+ "triangles": 7816,
+ "collision": false,
+ "notes": {
+  "canvas_m": [
+   0.75,
+   1.0
+  ],
+  "canvas_uv": "u left->right, v bottom->top, full 0..1"
+ }
+}

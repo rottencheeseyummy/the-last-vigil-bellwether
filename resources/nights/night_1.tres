@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 1
+title = "The First Watch"
+date_line = "Monday, 7 November 1994"
+music = "mus_night1"
+dread = 0.0
+light_energy = 1.0
+failing_lights = 0.0
+fog_density = 0.012
+fog_tint = Color(0.72, 0.74, 0.78, 1)
+ambient_energy = 0.34
+roaming = false
+can_hunt = false
+roam_interval = Vector2(90, 150)
+hunt_speed = 2.9
+stalk_speed = 1.0
+sight_range = 13.0
+hearing = 1.0
+patience = 1.0
+seal_strength = 60.0
+ambient_interval = Vector2(75, 120)
+ambient_events = Array[StringName]([&"distant_metal", &"candle_out", &"light_flicker"])

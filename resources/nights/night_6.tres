@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 6
+title = "The Last Record"
+date_line = "Saturday, 12 November 1994"
+music = "mus_tension"
+dread = 0.85
+light_energy = 0.64
+failing_lights = 0.45
+fog_density = 0.028
+fog_tint = Color(0.54, 0.62, 0.66, 1)
+ambient_energy = 0.18
+roaming = true
+can_hunt = true
+roam_interval = Vector2(60, 105)
+hunt_speed = 3.1
+stalk_speed = 1.15
+sight_range = 14.5
+hearing = 1.2
+patience = 0.85
+seal_strength = 38.0
+ambient_interval = Vector2(35, 65)
+ambient_events = Array[StringName]([&"bearer_crossing", &"whisper", &"weeping", &"ceiling_steps", &"distant_bell", &"knock", &"door_moves"])

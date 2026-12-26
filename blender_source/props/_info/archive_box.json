@@ -1,0 +1,33 @@
+{
+ "category": "archive",
+ "mount": "floor",
+ "objects": {
+  "archive_box": {
+   "tris": 768,
+   "materials": [
+    "paper_old",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.338,
+  "height_y": 0.27,
+  "depth_z": 0.418
+ },
+ "aabb_godot": {
+  "min": [
+   -0.169,
+   0.0,
+   -0.209
+  ],
+  "max": [
+   0.169,
+   0.27,
+   0.209
+  ]
+ },
+ "triangles": 768,
+ "collision": true
+}

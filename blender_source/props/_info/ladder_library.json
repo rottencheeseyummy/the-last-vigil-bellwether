@@ -1,0 +1,37 @@
+{
+ "category": "archive",
+ "mount": "floor",
+ "objects": {
+  "ladder_library": {
+   "tris": 1768,
+   "materials": [
+    "wood_oak",
+    "iron_black",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.534,
+  "height_y": 2.64,
+  "depth_z": 0.649
+ },
+ "aabb_godot": {
+  "min": [
+   -0.267,
+   -0.0,
+   -0.361
+  ],
+  "max": [
+   0.267,
+   2.64,
+   0.289
+  ]
+ },
+ "triangles": 1768,
+ "collision": true,
+ "notes": {
+  "pose": "leans back (away from +Z) 11 degrees; top hooks reach y=2.44 at 0.36 m behind the origin"
+ }
+}

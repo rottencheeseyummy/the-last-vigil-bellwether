@@ -1,0 +1,96 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "candelabra_floor": {
+   "tris": 8944,
+   "materials": [
+    "iron_black",
+    "brass_aged",
+    "wax",
+    "engraving_dark"
+   ]
+  },
+  "flame": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    -0.3,
+    1.2793,
+    -0.0
+   ]
+  },
+  "flame_2": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    -0.155,
+    1.364,
+    -0.0
+   ]
+  },
+  "flame_3": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.4893,
+    -0.0
+   ]
+  },
+  "flame_4": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.155,
+    1.349,
+    -0.0
+   ]
+  },
+  "flame_5": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.3,
+    1.3343,
+    -0.0
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   1.52,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.684,
+  "height_y": 1.532,
+  "depth_z": 0.408
+ },
+ "aabb_godot": {
+  "min": [
+   -0.342,
+   0.007,
+   -0.139
+  ],
+  "max": [
+   0.342,
+   1.539,
+   0.269
+  ]
+ },
+ "triangles": 9024,
+ "collision": true
+}

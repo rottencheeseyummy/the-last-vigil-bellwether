@@ -1,0 +1,73 @@
+{
+ "category": "mechanism",
+ "mount": "floor",
+ "objects": {
+  "bell_frame": {
+   "tris": 4060,
+   "materials": [
+    "iron_black",
+    "iron_rust",
+    "brass_aged",
+    "rope",
+    "carpet_runner"
+   ]
+  },
+  "bell": {
+   "tris": 20146,
+   "materials": [
+    "brass_aged",
+    "engraving_dark",
+    "wood_oak",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.98,
+    -0.0
+   ],
+   "motion": "swings about local X (Godot); pivot on the gudgeon axis; +/- 60 degrees is safe inside the frame"
+  },
+  "clapper": {
+   "tris": 580,
+   "materials": [
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.708,
+    -0.0
+   ],
+   "motion": "swings about local X (Godot); parent it to \"bell\" at runtime"
+  }
+ },
+ "markers": {
+  "mk_strike": [
+   0.0,
+   0.963,
+   0.58
+  ]
+ },
+ "size_m": {
+  "width_x": 1.96,
+  "height_y": 2.538,
+  "depth_z": 1.623
+ },
+ "aabb_godot": {
+  "min": [
+   -0.98,
+   0.0,
+   -0.78
+  ],
+  "max": [
+   0.98,
+   2.538,
+   0.843
+  ]
+ },
+ "triangles": 24786,
+ "collision": true,
+ "notes": {
+  "bell_mouth_diameter": 1.2,
+  "mouth_height": 0.863
+ }
+}

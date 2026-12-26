@@ -1,0 +1,42 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "photo_frame_a": {
+   "tris": 1702,
+   "materials": [
+    "brass_aged",
+    "photo_old",
+    "glass_clear",
+    "velvet_black"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.168,
+  "height_y": 0.225,
+  "depth_z": 0.109
+ },
+ "aabb_godot": {
+  "min": [
+   -0.084,
+   0.0,
+   -0.067
+  ],
+  "max": [
+   0.084,
+   0.225,
+   0.042
+  ]
+ },
+ "triangles": 1702,
+ "collision": false,
+ "notes": {
+  "photo_m": [
+   0.13,
+   0.175
+  ],
+  "photo_uv": "0..1, v up"
+ }
+}

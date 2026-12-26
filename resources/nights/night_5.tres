@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 5
+title = "The Dead Do Not Leave"
+date_line = "Friday, 11 November 1994"
+music = "mus_tension"
+dread = 0.7
+light_energy = 0.72
+failing_lights = 0.35
+fog_density = 0.024
+fog_tint = Color(0.58, 0.64, 0.7, 1)
+ambient_energy = 0.2
+roaming = true
+can_hunt = true
+roam_interval = Vector2(80, 130)
+hunt_speed = 2.95
+stalk_speed = 1.05
+sight_range = 13.5
+hearing = 1.1
+patience = 1.0
+seal_strength = 48.0
+ambient_interval = Vector2(40, 70)
+ambient_events = Array[StringName]([&"ceiling_steps", &"weeping", &"knock", &"whisper", &"bearer_crossing", &"light_flicker", &"distant_bell", &"object_falls"])

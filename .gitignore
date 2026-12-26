@@ -1,0 +1,9 @@
+# Godot import cache, rebuilt on first open
+.godot/
+# builds are attached to the GitHub releases
+export/*
+!export/.gdignore
+# Blender backups, Python caches, intermediate meshes the generators rebuild
+*.blend1
+__pycache__/
+blender_source/characters/mourner_build/

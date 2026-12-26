@@ -1,0 +1,105 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "candle_cluster": {
+   "tris": 7646,
+   "materials": [
+    "wax",
+    "engraving_dark"
+   ]
+  },
+  "flame": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0025,
+    0.2155,
+    -0.02
+   ]
+  },
+  "flame_2": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0705,
+    0.1349,
+    -0.0
+   ]
+  },
+  "flame_3": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    -0.0595,
+    0.1602,
+    -0.012
+   ]
+  },
+  "flame_4": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0225,
+    0.0896,
+    0.062
+   ]
+  },
+  "flame_5": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0575,
+    0.104,
+    -0.062
+   ]
+  },
+  "flame_6": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.1025,
+    0.0334,
+    0.045
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.26,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.312,
+  "height_y": 0.261,
+  "depth_z": 0.244
+ },
+ "aabb_godot": {
+  "min": [
+   -0.156,
+   0.0,
+   -0.123
+  ],
+  "max": [
+   0.156,
+   0.261,
+   0.121
+  ]
+ },
+ "triangles": 7742,
+ "collision": false
+}

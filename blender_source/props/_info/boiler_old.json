@@ -1,0 +1,51 @@
+{
+ "category": "maintenance",
+ "mount": "floor",
+ "objects": {
+  "boiler_old": {
+   "tris": 15672,
+   "materials": [
+    "iron_rust",
+    "iron_black",
+    "brass_aged",
+    "engraving_dark",
+    "ceramic",
+    "glass_clear"
+   ]
+  }
+ },
+ "markers": {
+  "mk_steam": [
+   0.2,
+   1.96,
+   -0.05
+  ],
+  "mk_fire": [
+   0.0,
+   0.6,
+   0.4
+  ]
+ },
+ "size_m": {
+  "width_x": 1.5,
+  "height_y": 2.506,
+  "depth_z": 1.126
+ },
+ "aabb_godot": {
+  "min": [
+   -0.694,
+   -0.0,
+   -0.561
+  ],
+  "max": [
+   0.806,
+   2.506,
+   0.566
+  ]
+ },
+ "triangles": 15672,
+ "collision": true,
+ "notes": {
+  "flue": "leaves at y=2.38 towards -Z, ends 0.56 m behind the origin"
+ }
+}

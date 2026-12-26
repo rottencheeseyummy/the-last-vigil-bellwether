@@ -1,0 +1,64 @@
+{
+ "room": "stair_service",
+ "markers": [
+  {
+   "name": "mk_light_01",
+   "room": "stair_service",
+   "kind": "light",
+   "position": [
+    15.2,
+    2.6557,
+    -48.9
+   ],
+   "note": "caged bulb on the vault crown"
+  },
+  {
+   "name": "mk_light_02",
+   "room": "stair_service",
+   "kind": "light",
+   "position": [
+    19.6,
+    0.1414,
+    -48.9
+   ],
+   "note": "caged bulb on the vault crown"
+  },
+  {
+   "name": "mk_light_03",
+   "room": "stair_service",
+   "kind": "light",
+   "position": [
+    24.0,
+    -2.3729,
+    -48.9
+   ],
+   "note": "caged bulb on the vault crown"
+  },
+  {
+   "name": "mk_light_04",
+   "room": "stair_service",
+   "kind": "light",
+   "position": [
+    28.6,
+    -5.0014,
+    -48.9
+   ],
+   "note": "caged bulb on the vault crown"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "stair",
+   "x": [
+    14,
+    30
+   ],
+   "z": [
+    -49.9,
+    -47.9
+   ],
+   "floor": 0,
+   "note": "keep open"
+  }
+ ]
+}

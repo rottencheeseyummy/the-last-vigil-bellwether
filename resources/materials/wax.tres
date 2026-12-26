@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/aged_marble.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/wax_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/wax_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/wax_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/uv_scale = 8.0
+shader_parameter/macro_local = true
+shader_parameter/macro_scale = 0.45
+shader_parameter/macro_albedo = 0.15
+shader_parameter/macro_roughness = 0.05
+shader_parameter/specular_level = 0.42
+shader_parameter/dust_amount = 0.12
+shader_parameter/sss_strength = 0.45
+shader_parameter/sss_tint = Color(0.949, 0.8118, 0.5804, 1)
+shader_parameter/polish_loss = 0.2
+shader_parameter/porosity = 0.0
+shader_parameter/wear_strength = 0.2
+shader_parameter/wear_color = Color(0.8471, 0.7804, 0.6118, 1)
+shader_parameter/dirt_strength = 0.55

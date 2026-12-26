@@ -1,0 +1,188 @@
+{
+ "room": "mourning",
+ "markers": [
+  {
+   "name": "mk_light_01",
+   "room": "mourning",
+   "kind": "light",
+   "position": [
+    17.75,
+    1.75,
+    -15.02
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_light_02",
+   "room": "mourning",
+   "kind": "light",
+   "position": [
+    16.25,
+    1.75,
+    -15.02
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_light_03",
+   "room": "mourning",
+   "kind": "light",
+   "position": [
+    16.25,
+    1.75,
+    -21.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_light_04",
+   "room": "mourning",
+   "kind": "light",
+   "position": [
+    17.75,
+    1.75,
+    -21.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_01",
+   "room": "mourning",
+   "kind": "candle",
+   "position": [
+    20.3,
+    0.3,
+    -19.63
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "mourning",
+   "kind": "candle",
+   "position": [
+    20.3,
+    0.3,
+    -17.37
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_altar_01",
+   "room": "mourning",
+   "kind": "altar",
+   "position": [
+    20.7,
+    0.3,
+    -18.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "kneeler / catafalque / portrait stands here"
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "mourning",
+   "kind": "hide",
+   "position": [
+    20.8,
+    0.3,
+    -17.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "behind the tied-back curtain"
+  },
+  {
+   "name": "mk_chandelier_01",
+   "room": "mourning",
+   "kind": "chandelier",
+   "position": [
+    17,
+    3.35,
+    -16.75
+   ]
+  },
+  {
+   "name": "mk_chandelier_02",
+   "room": "mourning",
+   "kind": "chandelier",
+   "position": [
+    17,
+    3.35,
+    -20.25
+   ]
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "seats_south",
+   "x": [
+    14.6,
+    18.6
+   ],
+   "z": [
+    -17.4,
+    -15.4
+   ],
+   "floor": 0,
+   "note": "two rows of chairs facing +x"
+  },
+  {
+   "name": "seats_north",
+   "x": [
+    14.6,
+    18.6
+   ],
+   "z": [
+    -21.6,
+    -19.6
+   ],
+   "floor": 0,
+   "note": "two rows of chairs facing +x"
+  },
+  {
+   "name": "aisle",
+   "x": [
+    14,
+    19.9
+   ],
+   "z": [
+    -19.3,
+    -17.7
+   ],
+   "floor": 0,
+   "note": "keep open"
+  }
+ ]
+}

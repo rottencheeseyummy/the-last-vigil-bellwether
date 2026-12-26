@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/fabric.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/book_cloth_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/book_cloth_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/book_cloth_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/uv_scale = 8.0
+shader_parameter/macro_local = true
+shader_parameter/macro_scale = 0.45
+shader_parameter/macro_albedo = 0.28
+shader_parameter/sheen_color = Color(0.4784, 0.4039, 0.3529, 1)
+shader_parameter/sheen_strength = 0.16
+shader_parameter/sheen_roughness = 0.5
+shader_parameter/wrap = 0.2
+shader_parameter/dust_amount = 0.15
+shader_parameter/specular_level = 0.4
+shader_parameter/wear_color = Color(0.4902, 0.4196, 0.3373, 1)
+shader_parameter/wear_roughness = 0.9

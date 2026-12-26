@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 2
+title = "Something Moved"
+date_line = "Tuesday, 8 November 1994"
+music = "mus_night2"
+dread = 0.15
+light_energy = 0.94
+failing_lights = 0.05
+fog_density = 0.014
+fog_tint = Color(0.7, 0.73, 0.78, 1)
+ambient_energy = 0.3
+roaming = false
+can_hunt = false
+roam_interval = Vector2(90, 150)
+hunt_speed = 2.9
+stalk_speed = 1.0
+sight_range = 13.0
+hearing = 1.0
+patience = 1.0
+seal_strength = 60.0
+ambient_interval = Vector2(55, 95)
+ambient_events = Array[StringName]([&"distant_metal", &"footsteps_behind", &"object_falls", &"door_moves", &"light_flicker", &"candle_out"])

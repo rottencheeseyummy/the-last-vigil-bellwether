@@ -1,0 +1,37 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "flower_stand": {
+   "tris": 15478,
+   "materials": [
+    "wood_panel",
+    "ceramic",
+    "gold_leaf",
+    "timber_rot",
+    "paper_old",
+    "leather_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.591,
+  "height_y": 1.45,
+  "depth_z": 0.549
+ },
+ "aabb_godot": {
+  "min": [
+   -0.289,
+   -0.029,
+   -0.318
+  ],
+  "max": [
+   0.302,
+   1.421,
+   0.231
+  ]
+ },
+ "triangles": 15478,
+ "collision": true
+}

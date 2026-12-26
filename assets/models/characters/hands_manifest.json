@@ -1,0 +1,291 @@
+{
+ "version": 1,
+ "fps": 30,
+ "space": "Godot axes, metres; put hands.glb at the camera origin, camera looks along -Z",
+ "animations": {
+  "idle_empty": {
+   "length": 3.5,
+   "loop": true,
+   "hands": "both",
+   "key_time": 0.0
+  },
+  "raise_flashlight": {
+   "length": 0.8,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.42
+  },
+  "idle_flashlight": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "bell_raise": {
+   "length": 0.9,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.48
+  },
+  "bell_idle": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "censer_raise": {
+   "length": 0.9,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.48
+  },
+  "censer_idle": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "seal_raise": {
+   "length": 0.9,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.48
+  },
+  "seal_idle": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "lantern_raise": {
+   "length": 0.9,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.48
+  },
+  "lantern_idle": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "bell_ring": {
+   "length": 2.0,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.44,
+   "note": "second, softer strike at 0.80 s"
+  },
+  "censer_swing": {
+   "length": 3.0,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.85,
+   "note": "outer point of the first swing"
+  },
+  "seal_press": {
+   "length": 1.8,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.56,
+   "note": "plate is flat against the door from 0.52 to 1.18 s"
+  },
+  "lantern_lift": {
+   "length": 2.6,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.8,
+   "note": "held high from 0.80 to 1.75 s"
+  },
+  "ledger_open": {
+   "length": 2.2,
+   "loop": false,
+   "hands": "both",
+   "key_time": 1.05,
+   "note": "right hand reaches the page"
+  },
+  "ledger_idle": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "both",
+   "key_time": 0.0
+  },
+  "ledger_write": {
+   "length": 3.7,
+   "loop": false,
+   "hands": "both",
+   "key_time": 0.95,
+   "note": "pen is in the hand from 0.47 to 3.27 s"
+  },
+  "door_push": {
+   "length": 1.3,
+   "loop": false,
+   "hands": "left",
+   "key_time": 0.48,
+   "note": "palm meets the door"
+  },
+  "pickup": {
+   "length": 1.2,
+   "loop": false,
+   "hands": "left",
+   "key_time": 0.64,
+   "note": "fingers close"
+  },
+  "use_generic": {
+   "length": 0.9,
+   "loop": false,
+   "hands": "left",
+   "key_time": 0.43,
+   "note": "index finger meets the button or keyhole"
+  },
+  "lever_pull": {
+   "length": 1.7,
+   "loop": false,
+   "hands": "left",
+   "key_time": 1.02,
+   "note": "lever fully down"
+  },
+  "inspect_hold": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "right",
+   "key_time": 0.0
+  },
+  "read_hold": {
+   "length": 3.6,
+   "loop": true,
+   "hands": "both",
+   "key_time": 0.0
+  },
+  "lower": {
+   "length": 0.5333,
+   "loop": false,
+   "hands": "right",
+   "key_time": 0.5
+  }
+ },
+ "attachments": {
+  "flashlight": {
+   "bone": "attach_r",
+   "position": [
+    -0.00292,
+    -6e-05,
+    -2e-05
+   ],
+   "rotation_degrees": [
+    47.9113,
+    0.9301,
+    56.6604
+   ]
+  },
+  "relic_bell": {
+   "bone": "attach_r",
+   "position": [
+    0.00853,
+    0.00017,
+    5e-05
+   ],
+   "rotation_degrees": [
+    -0.0,
+    -85.8574,
+    -0.0
+   ]
+  },
+  "relic_seal": {
+   "bone": "attach_r",
+   "position": [
+    -0.01475,
+    -0.0003,
+    -9e-05
+   ],
+   "rotation_degrees": [
+    -0.0,
+    -36.2699,
+    0.0
+   ]
+  },
+  "relic_censer": {
+   "bone": "attach_r",
+   "position": [
+    -0.004,
+    0.00592,
+    -0.02015
+   ],
+   "rotation_degrees": [
+    -3.3934,
+    35.9404,
+    -80.5536
+   ]
+  },
+  "relic_lantern": {
+   "bone": "attach_r",
+   "position": [
+    0.00139,
+    0.00576,
+    -0.00872
+   ],
+   "rotation_degrees": [
+    -3.3934,
+    35.9404,
+    -80.5536
+   ]
+  },
+  "relic_ledger": {
+   "bone": "attach_l",
+   "position": [
+    -0.00558,
+    0.00011,
+    3e-05
+   ],
+   "rotation_degrees": [
+    1.1496,
+    90.3431,
+    -41.9265
+   ]
+  },
+  "relic_pen": {
+   "bone": "attach_r",
+   "position": [
+    -0.03207,
+    0.02473,
+    -0.02048
+   ],
+   "rotation_degrees": [
+    -12.3014,
+    172.6758,
+    77.2665
+   ]
+  },
+  "small_object": {
+   "bone": "attach_r",
+   "position": [
+    -0.0037,
+    0.00622,
+    -0.0211
+   ],
+   "rotation_degrees": [
+    41.1463,
+    -22.8591,
+    57.184
+   ],
+   "note": "any object of about 5 cm centred on its origin, with inspect_hold"
+  }
+ },
+ "document": {
+  "note": "page of 21 x 28 cm for read_hold, placed relative to the camera (front = +Z)",
+  "position": [
+   0.0,
+   -0.085,
+   -0.385
+  ],
+  "rotation_degrees": [
+   -22.9727,
+   0.0,
+   0.0
+  ]
+ },
+ "materials": {
+  "hands": "hands_albedo/normal/orm",
+  "hands_sleeve": "hands_sleeve_albedo/normal/orm"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "category": "exterior",
+ "mount": "floor",
+ "objects": {
+  "gate_pillar": {
+   "tris": 7442,
+   "materials": [
+    "stone_carved",
+    "stone_wall",
+    "brass_aged",
+    "engraving_dark",
+    "iron_black"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.064,
+  "height_y": 4.042,
+  "depth_z": 1.049
+ },
+ "aabb_godot": {
+  "min": [
+   -0.523,
+   -0.152,
+   -0.525
+  ],
+  "max": [
+   0.541,
+   3.891,
+   0.524
+  ]
+ },
+ "triangles": 7442,
+ "collision": true,
+ "notes": {
+  "hinge_pins": "gate pins on the +X side at x=0.51, y=0.62 and 1.95; rotate/mirror for the other pillar; foundation runs 0.15 m below ground"
+ }
+}

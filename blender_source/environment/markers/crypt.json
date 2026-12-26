@@ -1,0 +1,1322 @@
+{
+ "room": "crypt",
+ "markers": [
+  {
+   "name": "mk_puddle_01",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    -2.6,
+    -8.02,
+    -60.2
+   ],
+   "radius": 1.5
+  },
+  {
+   "name": "mk_puddle_02",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    4.9,
+    -8.02,
+    -74.6
+   ],
+   "radius": 1.7
+  },
+  {
+   "name": "mk_puddle_03",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    -10.5,
+    -8.02,
+    -66.0
+   ],
+   "radius": 1.7
+  },
+  {
+   "name": "mk_puddle_04",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    11.0,
+    -8.02,
+    -82.0
+   ],
+   "radius": 1.6
+  },
+  {
+   "name": "mk_puddle_05",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    0.6,
+    -8.02,
+    -88.6
+   ],
+   "radius": 1.3
+  },
+  {
+   "name": "mk_puddle_06",
+   "room": "crypt",
+   "kind": "puddle",
+   "position": [
+    -4.6,
+    -8.02,
+    -79.6
+   ],
+   "radius": 1.2
+  },
+  {
+   "name": "mk_candle_01",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -57.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W1"
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -58.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W1"
+  },
+  {
+   "name": "JOSIAH BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -58.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W1"
+  },
+  {
+   "name": "mk_candle_03",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -62.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W2"
+  },
+  {
+   "name": "mk_candle_04",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -63.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W2"
+  },
+  {
+   "name": "TEMPERANCE BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -63.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W2"
+  },
+  {
+   "name": "mk_candle_05",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -67.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W3"
+  },
+  {
+   "name": "mk_candle_06",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -68.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W3"
+  },
+  {
+   "name": "ALDEN BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -68.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W3"
+  },
+  {
+   "name": "mk_candle_07",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -79.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W4"
+  },
+  {
+   "name": "mk_candle_08",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -80.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W4"
+  },
+  {
+   "name": "CONSTANCE BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -80.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W4"
+  },
+  {
+   "name": "mk_candle_09",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -84.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W5"
+  },
+  {
+   "name": "mk_candle_10",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -85.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W5"
+  },
+  {
+   "name": "EZRA BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -85.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W5"
+  },
+  {
+   "name": "mk_candle_11",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -89.14
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W6"
+  },
+  {
+   "name": "mk_candle_12",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -14.86,
+    -6.85,
+    -90.86
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W6"
+  },
+  {
+   "name": "LYDIA BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    -14.1,
+    -8.0,
+    -90.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "W6"
+  },
+  {
+   "name": "mk_candle_13",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -58.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E1"
+  },
+  {
+   "name": "mk_candle_14",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -57.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E1"
+  },
+  {
+   "name": "CORNELIUS BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -58.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E1"
+  },
+  {
+   "name": "mk_candle_15",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -63.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E2"
+  },
+  {
+   "name": "mk_candle_16",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -62.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E2"
+  },
+  {
+   "name": "PRUDENCE BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -63.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E2"
+  },
+  {
+   "name": "mk_candle_17",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -68.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E3"
+  },
+  {
+   "name": "mk_candle_18",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -67.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E3"
+  },
+  {
+   "name": "SILAS BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -68.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E3"
+  },
+  {
+   "name": "mk_candle_19",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -80.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E4"
+  },
+  {
+   "name": "mk_candle_20",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -79.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E4"
+  },
+  {
+   "name": "HESTER BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -80.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E4"
+  },
+  {
+   "name": "mk_candle_21",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -85.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E5"
+  },
+  {
+   "name": "mk_candle_22",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -84.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E5"
+  },
+  {
+   "name": "THADDEUS BELLWETHER",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -85.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E5"
+  },
+  {
+   "name": "mk_candle_23",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -90.86
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E6"
+  },
+  {
+   "name": "mk_candle_24",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    14.86,
+    -6.85,
+    -89.14
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E6"
+  },
+  {
+   "name": "",
+   "room": "crypt",
+   "kind": "tomb",
+   "position": [
+    14.1,
+    -8.0,
+    -90.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "tomb": "E6"
+  },
+  {
+   "name": "mk_candle_25",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -55.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_01",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    -7.87,
+    -5.5,
+    -55.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_26",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -60.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_27",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -65.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_02",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    -7.87,
+    -5.5,
+    -65.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_28",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -70.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_29",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -77.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_03",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    -7.87,
+    -5.5,
+    -77.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_30",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -82.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_31",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -6.03,
+    -6.45,
+    -87.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_04",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    -7.87,
+    -5.5,
+    -87.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_32",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -55.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_05",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    7.87,
+    -5.5,
+    -55.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_33",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -60.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_34",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -65.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_06",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    7.87,
+    -5.5,
+    -65.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_35",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -70.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_36",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -77.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_07",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    7.87,
+    -5.5,
+    -77.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_37",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -82.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_38",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    6.03,
+    -6.45,
+    -87.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_08",
+   "room": "crypt",
+   "kind": "light",
+   "position": [
+    7.87,
+    -5.5,
+    -87.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_39",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -3.15,
+    -7.86,
+    -61.79
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_40",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    3.15,
+    -7.86,
+    -61.79
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_41",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    3.15,
+    -7.86,
+    -83.79
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_42",
+   "room": "crypt",
+   "kind": "candle",
+   "position": [
+    -3.15,
+    -7.86,
+    -83.79
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_01",
+   "room": "crypt",
+   "kind": "chandelier",
+   "position": [
+    0,
+    -0.02,
+    -58.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_02",
+   "room": "crypt",
+   "kind": "chandelier",
+   "position": [
+    0,
+    -0.02,
+    -68.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_03",
+   "room": "crypt",
+   "kind": "chandelier",
+   "position": [
+    0,
+    -0.02,
+    -80.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_04",
+   "room": "crypt",
+   "kind": "chandelier",
+   "position": [
+    0,
+    -0.02,
+    -90.0
+   ]
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "crypt",
+   "kind": "hide",
+   "position": [
+    15.2,
+    -8.0,
+    -92.3
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "dark corner north of E6"
+  },
+  {
+   "name": "mk_hide_02",
+   "room": "crypt",
+   "kind": "hide",
+   "position": [
+    -15.2,
+    -8.0,
+    -92.3
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "dark corner north of W6"
+  },
+  {
+   "name": "mk_hide_03",
+   "room": "crypt",
+   "kind": "hide",
+   "position": [
+    -8.9,
+    -8.0,
+    -90.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "behind the iron screen"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "nave_centre_lane",
+   "x": [
+    -2.6,
+    2.6
+   ],
+   "z": [
+    -93,
+    -53.4
+   ],
+   "floor": -8.0,
+   "note": "keep open: sight line to D_DEEP"
+  },
+  {
+   "name": "aisle_west_bay_1",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -60.1,
+    -55.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_1",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -60.1,
+    -55.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_2",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -65.1,
+    -60.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_2",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -65.1,
+    -60.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_3",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -70.1,
+    -65.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_3",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -70.1,
+    -65.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_4",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -77.1,
+    -70.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_4",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -77.1,
+    -70.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_5",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -82.1,
+    -77.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_5",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -82.1,
+    -77.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_6",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -87.1,
+    -82.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_6",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -87.1,
+    -82.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_west_bay_7",
+   "x": [
+    -14.0,
+    -8.6
+   ],
+   "z": [
+    -92.1,
+    -87.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  },
+  {
+   "name": "aisle_east_bay_7",
+   "x": [
+    8.6,
+    14.0
+   ],
+   "z": [
+    -92.1,
+    -87.9
+   ],
+   "floor": -8.0,
+   "note": "free floor, keep 1.6 m lane"
+  }
+ ]
+}

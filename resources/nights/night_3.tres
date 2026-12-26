@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 3
+title = "The Hollow Mourner"
+date_line = "Wednesday, 9 November 1994"
+music = "mus_night2"
+dread = 0.35
+light_energy = 0.86
+failing_lights = 0.12
+fog_density = 0.017
+fog_tint = Color(0.66, 0.7, 0.76, 1)
+ambient_energy = 0.26
+roaming = false
+can_hunt = false
+roam_interval = Vector2(110, 170)
+hunt_speed = 2.7
+stalk_speed = 0.9
+sight_range = 12.0
+hearing = 0.9
+patience = 1.3
+seal_strength = 60.0
+ambient_interval = Vector2(50, 90)
+ambient_events = Array[StringName]([&"footsteps_behind", &"door_moves", &"distant_bell", &"weeping", &"light_flicker", &"whisper"])

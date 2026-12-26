@@ -1,0 +1,33 @@
+{
+ "category": "statues",
+ "mount": "floor",
+ "objects": {
+  "mourning_statue": {
+   "tris": 26152,
+   "materials": [
+    "marble_white",
+    "stone_carved"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.661,
+  "height_y": 1.845,
+  "depth_z": 0.603
+ },
+ "aabb_godot": {
+  "min": [
+   -0.331,
+   -0.001,
+   -0.301
+  ],
+  "max": [
+   0.331,
+   1.844,
+   0.302
+  ]
+ },
+ "triangles": 26152,
+ "collision": true
+}

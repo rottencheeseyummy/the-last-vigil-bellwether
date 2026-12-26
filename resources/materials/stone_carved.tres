@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/stone_carved_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/stone_carved_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/stone_carved_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_detail_mineral_normal.png" id="6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/tex_detail_normal = ExtResource("6")
+shader_parameter/detile_mode = 4
+shader_parameter/stain_amount = 0.35
+shader_parameter/stain_color = Color(0.5529, 0.5098, 0.4078, 1)
+shader_parameter/macro_albedo = 0.3
+shader_parameter/macro_roughness = 0.05
+shader_parameter/specular_level = 0.34
+shader_parameter/wear_color = Color(0.7216, 0.6824, 0.6, 1)
+shader_parameter/wear_strength = 0.5
+shader_parameter/wear_roughness = 0.8
+shader_parameter/dust_amount = 0.55
+shader_parameter/detail_scale = 10.0
+shader_parameter/detail_strength = 0.35

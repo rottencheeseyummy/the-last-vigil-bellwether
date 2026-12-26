@@ -1,0 +1,37 @@
+{
+ "category": "maintenance",
+ "mount": "floor",
+ "objects": {
+  "bucket_mop": {
+   "tris": 6178,
+   "materials": [
+    "metal_painted",
+    "concrete_damp",
+    "iron_black",
+    "wood_oak",
+    "engraving_dark",
+    "rope"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.381,
+  "height_y": 1.502,
+  "depth_z": 0.354
+ },
+ "aabb_godot": {
+  "min": [
+   -0.178,
+   0.0,
+   -0.18
+  ],
+  "max": [
+   0.203,
+   1.502,
+   0.174
+  ]
+ },
+ "triangles": 6178,
+ "collision": true
+}

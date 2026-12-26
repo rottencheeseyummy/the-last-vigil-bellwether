@@ -1,0 +1,57 @@
+{
+ "category": "exterior",
+ "mount": "floor",
+ "objects": {
+  "house_facade": {
+   "tris": 95180,
+   "materials": [
+    "stone_carved",
+    "glass_frosted",
+    "iron_black",
+    "bulb_warm",
+    "engraving_dark",
+    "stone_wall",
+    "slate_ancient",
+    "stone_floor",
+    "iron_rust",
+    "timber_rot"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   3.5,
+   1.75
+  ],
+  "mk_door": [
+   0.0,
+   0.0,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 35.241,
+  "height_y": 18.5,
+  "depth_z": 15.949
+ },
+ "aabb_godot": {
+  "min": [
+   -17.873,
+   -0.5,
+   -11.449
+  ],
+  "max": [
+   17.368,
+   18.0,
+   4.5
+  ]
+ },
+ "triangles": 95180,
+ "collision": false,
+ "notes": {
+  "door_opening": "2.4 x 3.2 m, centred on the origin, wall 0.5 m thick from z=+0.25 to z=-0.25 (Godot); no door leaves included",
+  "ground": "ground level y=0; plinth and porch slab continue 0.5 m below",
+  "use": "opening cinematic only, no collision; side and back are only roughed in"
+ }
+}

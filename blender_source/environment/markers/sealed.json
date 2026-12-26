@@ -1,0 +1,626 @@
+{
+ "room": "sealed",
+ "markers": [
+  {
+   "name": "mk_niche_01",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    4.5558,
+    -11.93,
+    -102.5398
+   ],
+   "facing": [
+    -0.4339,
+    0.0,
+    -0.901
+   ],
+   "index": 1
+  },
+  {
+   "name": "mk_candle_01",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    3.9067,
+    -11.93,
+    -102.8044
+   ],
+   "facing": [
+    -0.4339,
+    0.0,
+    -0.901
+   ]
+  },
+  {
+   "name": "mk_niche_02",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    10.2367,
+    -11.93,
+    -109.6635
+   ],
+   "facing": [
+    -0.9749,
+    0.0,
+    -0.2225
+   ],
+   "index": 2
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    9.6252,
+    -11.93,
+    -109.321
+   ],
+   "facing": [
+    -0.9749,
+    0.0,
+    -0.2225
+   ]
+  },
+  {
+   "name": "mk_niche_03",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    8.2092,
+    -11.93,
+    -118.5466
+   ],
+   "facing": [
+    -0.7818,
+    0.0,
+    0.6235
+   ],
+   "index": 3
+  },
+  {
+   "name": "mk_candle_03",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    8.0957,
+    -11.93,
+    -117.855
+   ],
+   "facing": [
+    -0.7818,
+    0.0,
+    0.6235
+   ]
+  },
+  {
+   "name": "mk_niche_04",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    0.0,
+    -11.93,
+    -122.5
+   ],
+   "facing": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "index": 4
+  },
+  {
+   "name": "mk_candle_04",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    0.47,
+    -11.93,
+    -121.98
+   ],
+   "facing": [
+    -0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_niche_05",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    -8.2092,
+    -11.93,
+    -118.5466
+   ],
+   "facing": [
+    0.7818,
+    0.0,
+    0.6235
+   ],
+   "index": 5
+  },
+  {
+   "name": "mk_candle_05",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    -7.5096,
+    -11.93,
+    -118.5899
+   ],
+   "facing": [
+    0.7818,
+    0.0,
+    0.6235
+   ]
+  },
+  {
+   "name": "mk_niche_06",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    -10.2367,
+    -11.93,
+    -109.6635
+   ],
+   "facing": [
+    0.9749,
+    0.0,
+    -0.2225
+   ],
+   "index": 6
+  },
+  {
+   "name": "mk_candle_06",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    -9.8344,
+    -11.93,
+    -110.2375
+   ],
+   "facing": [
+    0.9749,
+    0.0,
+    -0.2225
+   ]
+  },
+  {
+   "name": "mk_niche_07",
+   "room": "sealed",
+   "kind": "niche",
+   "position": [
+    -4.5558,
+    -11.93,
+    -102.5398
+   ],
+   "facing": [
+    0.4339,
+    0.0,
+    -0.901
+   ],
+   "index": 7
+  },
+  {
+   "name": "mk_candle_07",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    -4.7536,
+    -11.93,
+    -103.2123
+   ],
+   "facing": [
+    0.4339,
+    0.0,
+    -0.901
+   ]
+  },
+  {
+   "name": "mk_seat_01",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    1.844,
+    -11.47,
+    -108.1709
+   ],
+   "facing": [
+    -0.4339,
+    0.0,
+    -0.901
+   ],
+   "index": 1
+  },
+  {
+   "name": "mk_seat_02",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    4.1434,
+    -11.47,
+    -111.0543
+   ],
+   "facing": [
+    -0.9749,
+    0.0,
+    -0.2225
+   ],
+   "index": 2
+  },
+  {
+   "name": "mk_seat_03",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    3.3228,
+    -11.47,
+    -114.6498
+   ],
+   "facing": [
+    -0.7818,
+    0.0,
+    0.6235
+   ],
+   "index": 3
+  },
+  {
+   "name": "mk_seat_04",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    0.0,
+    -11.47,
+    -116.25
+   ],
+   "facing": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "index": 4
+  },
+  {
+   "name": "mk_seat_05",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    -3.3228,
+    -11.47,
+    -114.6498
+   ],
+   "facing": [
+    0.7818,
+    0.0,
+    0.6235
+   ],
+   "index": 5
+  },
+  {
+   "name": "mk_seat_06",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    -4.1434,
+    -11.47,
+    -111.0543
+   ],
+   "facing": [
+    0.9749,
+    0.0,
+    -0.2225
+   ],
+   "index": 6
+  },
+  {
+   "name": "mk_seat_07",
+   "room": "sealed",
+   "kind": "seat",
+   "position": [
+    -1.844,
+    -11.47,
+    -108.1709
+   ],
+   "facing": [
+    0.4339,
+    0.0,
+    -0.901
+   ],
+   "index": 7
+  },
+  {
+   "name": "mk_bier_01",
+   "room": "sealed",
+   "kind": "bier",
+   "position": [
+    0.0,
+    -11.345,
+    -112.0
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_08",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    -0.68,
+    -11.7,
+    -110.7
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_09",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    -0.68,
+    -11.7,
+    -113.3
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_10",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    0.68,
+    -11.7,
+    -110.7
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_11",
+   "room": "sealed",
+   "kind": "candle",
+   "position": [
+    0.68,
+    -11.7,
+    -113.3
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_rope_01",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    1.3811,
+    -9.95,
+    -110.0334
+   ],
+   "index": 1
+  },
+  {
+   "name": "mk_light_01",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    3.7396,
+    -9.8,
+    -106.5617
+   ],
+   "facing": [
+    -0.5666,
+    0.0,
+    -0.824
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_02",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    2.1855,
+    -9.7,
+    -111.5305
+   ],
+   "index": 2
+  },
+  {
+   "name": "mk_light_02",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    6.4441,
+    -9.8,
+    -110.574
+   ],
+   "facing": [
+    -0.9764,
+    0.0,
+    -0.2161
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_03",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    1.7517,
+    -10.3,
+    -113.4812
+   ],
+   "index": 3
+  },
+  {
+   "name": "mk_light_03",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    4.9753,
+    -9.8,
+    -116.3367
+   ],
+   "facing": [
+    -0.7538,
+    0.0,
+    0.6571
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_04",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    0.0856,
+    -9.55,
+    -114.3354
+   ],
+   "index": 4
+  },
+  {
+   "name": "mk_light_04",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    0.2834,
+    -9.8,
+    -118.5939
+   ],
+   "facing": [
+    -0.0429,
+    0.0,
+    0.9991
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_05",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    -1.8044,
+    -9.85,
+    -113.4097
+   ],
+   "index": 5
+  },
+  {
+   "name": "mk_light_05",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    -5.1611,
+    -9.8,
+    -116.1138
+   ],
+   "facing": [
+    0.782,
+    0.0,
+    0.6233
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_06",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    -2.2165,
+    -10.65,
+    -111.596
+   ],
+   "index": 6
+  },
+  {
+   "name": "mk_light_06",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    -6.4753,
+    -9.8,
+    -110.723
+   ],
+   "facing": [
+    0.9811,
+    0.0,
+    -0.1935
+   ],
+   "note": "free-standing light position"
+  },
+  {
+   "name": "mk_rope_07",
+   "room": "sealed",
+   "kind": "rope",
+   "position": [
+    -0.55,
+    -9.75,
+    -109.9498
+   ],
+   "index": 7
+  },
+  {
+   "name": "mk_light_07",
+   "room": "sealed",
+   "kind": "light",
+   "position": [
+    -1.7244,
+    -9.8,
+    -105.6292
+   ],
+   "facing": [
+    0.2613,
+    0.0,
+    -0.9653
+   ],
+   "note": "free-standing light position"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "outer_ambulatory",
+   "x": [
+    -8.5,
+    8.5
+   ],
+   "z": [
+    -120,
+    -104
+   ],
+   "floor": -12.0,
+   "note": "ring between r=5.2 and r=7 around (0,112) is free"
+  },
+  {
+   "name": "entrance_lane",
+   "x": [
+    -0.9,
+    0.9
+   ],
+   "z": [
+    -108,
+    -102
+   ],
+   "floor": -12.0,
+   "note": "keep open"
+  }
+ ]
+}

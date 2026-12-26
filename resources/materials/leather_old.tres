@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/leather_old_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/leather_old_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/leather_old_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/uv_scale = 4.0
+shader_parameter/macro_local = true
+shader_parameter/macro_scale = 0.45
+shader_parameter/macro_albedo = 0.24
+shader_parameter/macro_roughness = 0.1
+shader_parameter/specular_level = 0.45
+shader_parameter/dust_amount = 0.17
+shader_parameter/wear_color = Color(0.4784, 0.3333, 0.2235, 1)
+shader_parameter/wear_roughness = 0.62
+shader_parameter/wear_strength = 0.65

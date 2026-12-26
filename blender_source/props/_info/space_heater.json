@@ -1,0 +1,46 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "space_heater": {
+   "tris": 6416,
+   "materials": [
+    "iron_black",
+    "metal_painted",
+    "brass_aged",
+    "ceramic",
+    "iron_rust",
+    "rope"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.32,
+   0.1
+  ]
+ },
+ "size_m": {
+  "width_x": 0.454,
+  "height_y": 0.478,
+  "depth_z": 0.34
+ },
+ "aabb_godot": {
+  "min": [
+   -0.192,
+   0.0,
+   -0.222
+  ],
+  "max": [
+   0.263,
+   0.478,
+   0.118
+  ]
+ },
+ "triangles": 6416,
+ "collision": true,
+ "notes": {
+  "glow": "the coil uses iron_rust (cold); give it an emissive override when switched on"
+ }
+}

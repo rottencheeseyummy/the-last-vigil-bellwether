@@ -1,0 +1,117 @@
+{
+ "room": "unnamed",
+ "markers": [
+  {
+   "name": "mk_puddle_01",
+   "room": "unnamed",
+   "kind": "puddle",
+   "position": [
+    -22.6,
+    -8.02,
+    -71.6
+   ],
+   "radius": 0.9
+  },
+  {
+   "name": "mk_lid_axis_01",
+   "room": "unnamed",
+   "kind": "lid_axis",
+   "position": [
+    -20.8,
+    -6.998,
+    -74.16
+   ],
+   "note": "current pose of unnamed_lid; closed pose is x=-20.6 z=-74 rotation 0",
+   "yaw": 0.13
+  },
+  {
+   "name": "mk_candle_01",
+   "room": "unnamed",
+   "kind": "candle",
+   "position": [
+    -19.98,
+    -7.7,
+    -72.8
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "unnamed",
+   "kind": "candle",
+   "position": [
+    -19.98,
+    -7.7,
+    -75.2
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_03",
+   "room": "unnamed",
+   "kind": "candle",
+   "position": [
+    -24.28,
+    -6.5,
+    -74.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "unnamed",
+   "kind": "hide",
+   "position": [
+    -23.9,
+    -8.0,
+    -77.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    1.0
+   ],
+   "note": "corner behind the sarcophagus"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "west_side",
+   "x": [
+    -24.1,
+    -22.2
+   ],
+   "z": [
+    -77.6,
+    -72.8
+   ],
+   "floor": -8.0,
+   "note": "clear floor"
+  },
+  {
+   "name": "door_lane",
+   "x": [
+    -19.4,
+    -16.4
+   ],
+   "z": [
+    -75,
+    -73
+   ],
+   "floor": -8.0,
+   "note": "keep clear"
+  }
+ ]
+}

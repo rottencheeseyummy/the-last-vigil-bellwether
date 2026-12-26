@@ -1,0 +1,54 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "telephone_rotary": {
+   "tris": 6714,
+   "materials": [
+    "iron_black",
+    "leather_old",
+    "brass_aged",
+    "ceramic",
+    "engraving_dark",
+    "paper_old",
+    "rope"
+   ]
+  },
+  "handset": {
+   "tris": 3112,
+   "materials": [
+    "iron_black",
+    "engraving_dark"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.135,
+    -0.032
+   ],
+   "motion": "lift along +Y (Godot); lies across the cradle along X"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.411,
+  "height_y": 0.184,
+  "depth_z": 0.224
+ },
+ "aabb_godot": {
+  "min": [
+   -0.231,
+   -0.0,
+   -0.133
+  ],
+  "max": [
+   0.18,
+   0.184,
+   0.091
+  ]
+ },
+ "triangles": 9826,
+ "collision": false,
+ "notes": {
+  "cord": "the curly cord stays with the base and ends under the mouthpiece"
+ }
+}

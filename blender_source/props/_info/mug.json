@@ -1,0 +1,34 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "mug": {
+   "tris": 1536,
+   "materials": [
+    "ceramic",
+    "engraving_dark",
+    "leather_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.115,
+  "height_y": 0.096,
+  "depth_z": 0.082
+ },
+ "aabb_godot": {
+  "min": [
+   -0.041,
+   0.0,
+   -0.041
+  ],
+  "max": [
+   0.074,
+   0.096,
+   0.041
+  ]
+ },
+ "triangles": 1536,
+ "collision": false
+}

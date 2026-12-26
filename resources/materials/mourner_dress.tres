@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/ghost_cloth.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/characters/mourner_dress_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/characters/mourner_dress_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/characters/mourner_dress_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_detail_weave_normal.png" id="5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_detail_normal = ExtResource("5")

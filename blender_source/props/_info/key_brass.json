@@ -1,0 +1,32 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "key_brass": {
+   "tris": 744,
+   "materials": [
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.025,
+  "height_y": 0.008,
+  "depth_z": 0.089
+ },
+ "aabb_godot": {
+  "min": [
+   -0.011,
+   0.0,
+   -0.043
+  ],
+  "max": [
+   0.014,
+   0.008,
+   0.046
+  ]
+ },
+ "triangles": 744,
+ "collision": false
+}

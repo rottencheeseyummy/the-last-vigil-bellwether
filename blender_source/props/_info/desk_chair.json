@@ -1,0 +1,35 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "desk_chair": {
+   "tris": 9154,
+   "materials": [
+    "wood_oak",
+    "iron_black",
+    "brass_aged",
+    "leather_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.557,
+  "height_y": 0.866,
+  "depth_z": 0.479
+ },
+ "aabb_godot": {
+  "min": [
+   -0.279,
+   0.0,
+   -0.254
+  ],
+  "max": [
+   0.279,
+   0.866,
+   0.225
+  ]
+ },
+ "triangles": 9154,
+ "collision": true
+}

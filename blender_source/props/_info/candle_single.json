@@ -1,0 +1,51 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "candle_single": {
+   "tris": 2280,
+   "materials": [
+    "brass_aged",
+    "wax",
+    "engraving_dark"
+   ]
+  },
+  "flame": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0025,
+    0.1489,
+    -0.0
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.1819,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.194,
+  "height_y": 0.197,
+  "depth_z": 0.158
+ },
+ "aabb_godot": {
+  "min": [
+   -0.079,
+   0.0,
+   -0.079
+  ],
+  "max": [
+   0.115,
+   0.197,
+   0.079
+  ]
+ },
+ "triangles": 2296,
+ "collision": false
+}

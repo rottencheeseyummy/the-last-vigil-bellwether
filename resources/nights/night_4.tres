@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 4
+title = "The Unsealed Room"
+date_line = "Thursday, 10 November 1994"
+music = "mus_tension"
+dread = 0.5
+light_energy = 0.8
+failing_lights = 0.2
+fog_density = 0.02
+fog_tint = Color(0.62, 0.67, 0.74, 1)
+ambient_energy = 0.23
+roaming = true
+can_hunt = true
+roam_interval = Vector2(120, 190)
+hunt_speed = 2.8
+stalk_speed = 0.95
+sight_range = 12.5
+hearing = 1.0
+patience = 1.15
+seal_strength = 60.0
+ambient_interval = Vector2(50, 85)
+ambient_events = Array[StringName]([&"ceiling_steps", &"weeping", &"door_moves", &"knock", &"phone_once", &"candle_out", &"bearer_crossing"])

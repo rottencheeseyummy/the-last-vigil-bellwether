@@ -1,0 +1,40 @@
+{
+ "category": "archive",
+ "mount": "floor",
+ "objects": {
+  "shelf_archive": {
+   "tris": 22694,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "brass_aged",
+    "engraving_dark",
+    "paper_old",
+    "leather_old",
+    "gold_leaf",
+    "book_cloth",
+    "velvet_black"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.328,
+  "height_y": 2.413,
+  "depth_z": 0.424
+ },
+ "aabb_godot": {
+  "min": [
+   -0.664,
+   0.0,
+   -0.18
+  ],
+  "max": [
+   0.664,
+   2.413,
+   0.244
+  ]
+ },
+ "triangles": 22694,
+ "collision": true
+}

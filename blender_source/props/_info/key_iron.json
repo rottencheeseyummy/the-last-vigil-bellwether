@@ -1,0 +1,32 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "key_iron": {
+   "tris": 866,
+   "materials": [
+    "iron_rust"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.041,
+  "height_y": 0.01,
+  "depth_z": 0.127
+ },
+ "aabb_godot": {
+  "min": [
+   -0.02,
+   0.0,
+   -0.064
+  ],
+  "max": [
+   0.021,
+   0.01,
+   0.062
+  ]
+ },
+ "triangles": 866,
+ "collision": false
+}

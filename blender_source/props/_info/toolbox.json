@@ -1,0 +1,38 @@
+{
+ "category": "maintenance",
+ "mount": "floor",
+ "objects": {
+  "toolbox": {
+   "tris": 2072,
+   "materials": [
+    "metal_painted",
+    "carpet_runner",
+    "wood_oak",
+    "engraving_dark",
+    "iron_rust",
+    "iron_black",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.464,
+  "height_y": 0.359,
+  "depth_z": 0.36
+ },
+ "aabb_godot": {
+  "min": [
+   -0.232,
+   0.0,
+   -0.244
+  ],
+  "max": [
+   0.232,
+   0.359,
+   0.116
+  ]
+ },
+ "triangles": 2072,
+ "collision": true
+}

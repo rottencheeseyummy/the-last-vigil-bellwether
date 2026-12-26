@@ -1,0 +1,51 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "candle_stand_iron": {
+   "tris": 6594,
+   "materials": [
+    "iron_black",
+    "wax",
+    "engraving_dark"
+   ]
+  },
+  "flame": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.002,
+    1.2888,
+    0.004
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   1.36,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.382,
+  "height_y": 1.342,
+  "depth_z": 0.333
+ },
+ "aabb_godot": {
+  "min": [
+   -0.191,
+   0.007,
+   -0.114
+  ],
+  "max": [
+   0.191,
+   1.349,
+   0.219
+  ]
+ },
+ "triangles": 6610,
+ "collision": true
+}

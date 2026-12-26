@@ -1,0 +1,39 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "curtain_mourning": {
+   "tris": 21920,
+   "materials": [
+    "velvet_black",
+    "gold_leaf",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 2.264,
+  "height_y": 2.672,
+  "depth_z": 0.391
+ },
+ "aabb_godot": {
+  "min": [
+   -1.132,
+   0.009,
+   -0.175
+  ],
+  "max": [
+   1.132,
+   2.681,
+   0.216
+  ]
+ },
+ "triangles": 21920,
+ "collision": true,
+ "notes": {
+  "width_total": 2.13,
+  "rod_height": 2.65,
+  "gap": "pair meets in the middle; each half gathered to about 0.86 m"
+ }
+}

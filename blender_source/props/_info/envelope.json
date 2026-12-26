@@ -1,0 +1,33 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "envelope": {
+   "tris": 1108,
+   "materials": [
+    "paper_old",
+    "leather_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.165,
+  "height_y": 0.009,
+  "depth_z": 0.115
+ },
+ "aabb_godot": {
+  "min": [
+   -0.083,
+   0.0,
+   -0.058
+  ],
+  "max": [
+   0.083,
+   0.009,
+   0.058
+  ]
+ },
+ "triangles": 1108,
+ "collision": false
+}

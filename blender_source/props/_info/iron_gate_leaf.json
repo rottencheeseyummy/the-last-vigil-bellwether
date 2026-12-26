@@ -1,0 +1,38 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "iron_gate_leaf": {
+   "tris": 14092,
+   "materials": [
+    "iron_black",
+    "brass_aged",
+    "iron_rust",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.118,
+  "height_y": 2.3,
+  "depth_z": 0.092
+ },
+ "aabb_godot": {
+  "min": [
+   -0.022,
+   0.02,
+   -0.046
+  ],
+  "max": [
+   1.096,
+   2.32,
+   0.046
+  ]
+ },
+ "triangles": 14092,
+ "collision": true,
+ "notes": {
+  "hinge": "origin on the hinge line at floor level, leaf extends along +X; 1.10 x 2.30 m, mirror it for a pair"
+ }
+}

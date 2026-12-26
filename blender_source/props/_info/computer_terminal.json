@@ -1,0 +1,52 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "computer_terminal": {
+   "tris": 3948,
+   "materials": [
+    "metal_painted",
+    "iron_black",
+    "engraving_dark",
+    "bulb_warm",
+    "screen_crt",
+    "brass_aged",
+    "ceramic"
+   ]
+  }
+ },
+ "markers": {
+  "mk_screen": [
+   0.004,
+   0.325,
+   0.115
+  ],
+  "mk_light": [
+   0.0,
+   0.33,
+   0.3
+  ]
+ },
+ "size_m": {
+  "width_x": 0.541,
+  "height_y": 0.471,
+  "depth_z": 0.627
+ },
+ "aabb_godot": {
+  "min": [
+   -0.24,
+   -0.001,
+   -0.277
+  ],
+  "max": [
+   0.301,
+   0.47,
+   0.35
+  ]
+ },
+ "triangles": 3948,
+ "collision": false,
+ "notes": {
+  "screen": "screen_crt UV 0..1, 4:3 approx, u left->right, v up"
+ }
+}

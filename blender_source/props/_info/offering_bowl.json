@@ -1,0 +1,38 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "offering_bowl": {
+   "tris": 6306,
+   "materials": [
+    "brass_aged",
+    "concrete_damp",
+    "iron_rust",
+    "timber_rot",
+    "leather_old",
+    "wax",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.301,
+  "height_y": 0.147,
+  "depth_z": 0.3
+ },
+ "aabb_godot": {
+  "min": [
+   -0.15,
+   0.0,
+   -0.15
+  ],
+  "max": [
+   0.151,
+   0.147,
+   0.15
+  ]
+ },
+ "triangles": 6306,
+ "collision": false
+}

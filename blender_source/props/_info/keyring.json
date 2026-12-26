@@ -1,0 +1,35 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "keyring": {
+   "tris": 3880,
+   "materials": [
+    "iron_black",
+    "brass_aged",
+    "iron_rust",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.181,
+  "height_y": 0.014,
+  "depth_z": 0.146
+ },
+ "aabb_godot": {
+  "min": [
+   -0.102,
+   0.0,
+   -0.066
+  ],
+  "max": [
+   0.079,
+   0.014,
+   0.08
+  ]
+ },
+ "triangles": 3880,
+ "collision": false
+}

@@ -1,0 +1,421 @@
+{
+ "file": "mourner.glb",
+ "facing": "+Z (Godot)",
+ "fps": 30,
+ "triangles": {
+  "total": 94234,
+  "Mourner_Accessories": 3534,
+  "Mourner_Body": 11376,
+  "Mourner_Boots": 3240,
+  "Mourner_Dress": 15488,
+  "Mourner_Hair": 6080,
+  "Mourner_Head": 24532,
+  "Mourner_Overskirt": 12288,
+  "Mourner_Underskirt": 6912,
+  "Mourner_Veil": 10784
+ },
+ "materials": [
+  "mourner_metal",
+  "mourner_skin",
+  "mourner_underskirt",
+  "mourner_boots",
+  "mourner_dress",
+  "mourner_hair",
+  "mourner_face",
+  "mourner_eye",
+  "mourner_cornea",
+  "mourner_teeth",
+  "mourner_mouth",
+  "mourner_veil"
+ ],
+ "animations": {
+  "idle": {
+   "length": 4.9667,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "breathe_slow": {
+   "length": 5.9667,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "observe": {
+   "length": 6.9667,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "walk_slow": {
+   "length": 1.7333,
+   "loop": true,
+   "intended_speed": 0.969,
+   "step_phases": [
+    0.0,
+    0.5
+   ],
+   "in_glb": true
+  },
+  "walk_disturbed": {
+   "length": 1.6,
+   "loop": true,
+   "intended_speed": 2.375,
+   "step_phases": [
+    0.0,
+    0.23,
+    0.5,
+    0.73
+   ],
+   "in_glb": true
+  },
+  "turn_sudden": {
+   "length": 1.3667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "turn_starts": 0.13,
+    "eyes_meet": 0.73
+   },
+   "in_glb": true
+  },
+  "head_tilt": {
+   "length": 4.4667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "look_player": {
+   "length": 4.9667,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "reach": {
+   "length": 3.6333,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "arms_out": 2.2
+   },
+   "in_glb": true
+  },
+  "creep": {
+   "length": 1.4333,
+   "loop": true,
+   "intended_speed": 1.326,
+   "step_phases": [
+    0.0,
+    0.5
+   ],
+   "in_glb": true
+  },
+  "crawl": {
+   "length": 1.9667,
+   "loop": true,
+   "intended_speed": 0.559,
+   "step_phases": [
+    0.0,
+    0.5
+   ],
+   "in_glb": true
+  },
+  "approach_sudden": {
+   "length": 1.2,
+   "loop": true,
+   "intended_speed": 3.167,
+   "step_phases": [
+    0.0,
+    0.22,
+    0.5,
+    0.72
+   ],
+   "in_glb": true
+  },
+  "attack_prepare": {
+   "length": 1.4667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "head_snaps_forward": 1.0
+   },
+   "in_glb": true
+  },
+  "jumpscare": {
+   "length": 2.2,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "hit": 0.55,
+    "hands_close": 1.33
+   },
+   "eye_target": [
+    0,
+    -0.08,
+    1.62
+   ],
+   "in_glb": true
+  },
+  "disrupted": {
+   "length": 3.3,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "recoil_peak": 0.27
+   },
+   "in_glb": true
+  },
+  "retreat": {
+   "length": 1.9667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "disappear": {
+   "length": 1.3667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "emerge": {
+   "length": 4.1333,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "head_up": 3.4
+   },
+   "in_glb": true
+  },
+  "stand_back": {
+   "length": 4.0,
+   "loop": true,
+   "intended_speed": 0.0,
+   "facing": "back turned: the body is rotated 180 degrees inside the clip",
+   "in_glb": true
+  },
+  "glide": {
+   "length": 3.9667,
+   "loop": true,
+   "intended_speed": 1.3,
+   "note": "legs still; the speed is free (0.5 to 1.5 m/s)",
+   "in_glb": true
+  },
+  "kneel_mourn": {
+   "length": 5.9667,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "release": {
+   "length": 7.4667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "weight_leaves": 1.6,
+    "upright": 4.2,
+    "head_lowered": 6.6
+   },
+   "in_glb": true
+  }
+ },
+ "shape_keys": [
+  "blink_l",
+  "blink_r",
+  "brow_grief",
+  "cheek_suck",
+  "face_scare",
+  "face_twitch",
+  "jaw_offset",
+  "jaw_open",
+  "lids_wide",
+  "mouth_distort",
+  "mouth_extreme",
+  "mouth_smile_wrong"
+ ],
+ "bones": [
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "jaw",
+  "eye_l",
+  "eye_r",
+  "clavicle_l",
+  "upperarm_l",
+  "upperarm_twist_l",
+  "forearm_l",
+  "forearm_twist_l",
+  "hand_l",
+  "thumb_1_l",
+  "thumb_2_l",
+  "thumb_3_l",
+  "index_1_l",
+  "index_2_l",
+  "index_3_l",
+  "middle_1_l",
+  "middle_2_l",
+  "middle_3_l",
+  "ring_1_l",
+  "ring_2_l",
+  "ring_3_l",
+  "pinky_1_l",
+  "pinky_2_l",
+  "pinky_3_l",
+  "clavicle_r",
+  "upperarm_r",
+  "upperarm_twist_r",
+  "forearm_r",
+  "forearm_twist_r",
+  "hand_r",
+  "thumb_1_r",
+  "thumb_2_r",
+  "thumb_3_r",
+  "index_1_r",
+  "index_2_r",
+  "index_3_r",
+  "middle_1_r",
+  "middle_2_r",
+  "middle_3_r",
+  "ring_1_r",
+  "ring_2_r",
+  "ring_3_r",
+  "pinky_1_r",
+  "pinky_2_r",
+  "pinky_3_r",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r"
+ ],
+ "chains": {
+  "veil_00": [
+   "veil_00_0",
+   "veil_00_1",
+   "veil_00_2",
+   "veil_00_3",
+   "veil_00_4"
+  ],
+  "veil_01": [
+   "veil_01_0",
+   "veil_01_1",
+   "veil_01_2",
+   "veil_01_3",
+   "veil_01_4"
+  ],
+  "veil_02": [
+   "veil_02_0",
+   "veil_02_1",
+   "veil_02_2",
+   "veil_02_3",
+   "veil_02_4"
+  ],
+  "veil_03": [
+   "veil_03_0",
+   "veil_03_1",
+   "veil_03_2",
+   "veil_03_3",
+   "veil_03_4"
+  ],
+  "veil_04": [
+   "veil_04_0",
+   "veil_04_1",
+   "veil_04_2",
+   "veil_04_3",
+   "veil_04_4"
+  ],
+  "hair_00": [
+   "hair_00_0",
+   "hair_00_1",
+   "hair_00_2",
+   "hair_00_3",
+   "hair_00_4"
+  ],
+  "hair_01": [
+   "hair_01_0",
+   "hair_01_1",
+   "hair_01_2",
+   "hair_01_3",
+   "hair_01_4"
+  ],
+  "hair_02": [
+   "hair_02_0",
+   "hair_02_1",
+   "hair_02_2",
+   "hair_02_3",
+   "hair_02_4"
+  ],
+  "hair_03": [
+   "hair_03_0",
+   "hair_03_1",
+   "hair_03_2",
+   "hair_03_3",
+   "hair_03_4"
+  ],
+  "skirt_00": [
+   "skirt_00_0",
+   "skirt_00_1",
+   "skirt_00_2",
+   "skirt_00_3"
+  ],
+  "skirt_01": [
+   "skirt_01_0",
+   "skirt_01_1",
+   "skirt_01_2",
+   "skirt_01_3"
+  ],
+  "skirt_02": [
+   "skirt_02_0",
+   "skirt_02_1",
+   "skirt_02_2",
+   "skirt_02_3"
+  ],
+  "skirt_03": [
+   "skirt_03_0",
+   "skirt_03_1",
+   "skirt_03_2",
+   "skirt_03_3"
+  ],
+  "skirt_04": [
+   "skirt_04_0",
+   "skirt_04_1",
+   "skirt_04_2",
+   "skirt_04_3"
+  ],
+  "skirt_05": [
+   "skirt_05_0",
+   "skirt_05_1",
+   "skirt_05_2",
+   "skirt_05_3"
+  ],
+  "skirt_06": [
+   "skirt_06_0",
+   "skirt_06_1",
+   "skirt_06_2",
+   "skirt_06_3"
+  ],
+  "skirt_07": [
+   "skirt_07_0",
+   "skirt_07_1",
+   "skirt_07_2",
+   "skirt_07_3"
+  ],
+  "skirt_08": [
+   "skirt_08_0",
+   "skirt_08_1",
+   "skirt_08_2",
+   "skirt_08_3"
+  ],
+  "skirt_09": [
+   "skirt_09_0",
+   "skirt_09_1",
+   "skirt_09_2",
+   "skirt_09_3"
+  ]
+ }
+}

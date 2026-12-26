@@ -1,0 +1,62 @@
+{
+ "category": "office",
+ "mount": "wall",
+ "objects": {
+  "wall_clock": {
+   "tris": 6246,
+   "materials": [
+    "wood_panel",
+    "ceramic",
+    "engraving_dark",
+    "brass_aged",
+    "glass_clear"
+   ]
+  },
+  "hand_hour": {
+   "tris": 220,
+   "materials": [
+    "iron_black",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.0,
+    0.031
+   ],
+   "motion": "rotate about local Z (Godot); modelled pointing to 12; clockwise from the front = negative angle"
+  },
+  "hand_minute": {
+   "tris": 220,
+   "materials": [
+    "iron_black",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.0,
+    0.031
+   ],
+   "motion": "rotate about local Z (Godot); modelled pointing to 12; clockwise from the front = negative angle"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.395,
+  "height_y": 0.388,
+  "depth_z": 0.06
+ },
+ "aabb_godot": {
+  "min": [
+   -0.194,
+   -0.194,
+   -0.0
+  ],
+  "max": [
+   0.201,
+   0.194,
+   0.06
+  ]
+ },
+ "triangles": 6686,
+ "collision": false
+}

@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/marble_dark_floor_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/marble_dark_floor_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/marble_dark_floor_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/marble_dark_floor_height.png" id="6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/tex_height = ExtResource("6")
+shader_parameter/detile_mode = 3
+shader_parameter/detile_flip = true
+shader_parameter/detile_cells = Vector2(2, 2)
+shader_parameter/macro_albedo = 0.16
+shader_parameter/macro_roughness = 0.1
+shader_parameter/specular_level = 0.55
+shader_parameter/wear_color = Color(0.3608, 0.3843, 0.3569, 1)
+shader_parameter/wear_roughness = 0.5
+shader_parameter/dust_amount = 0.18
+shader_parameter/dirt_strength = 0.6
+shader_parameter/puddle_amount = 0.0
+shader_parameter/porosity = 0.2
+shader_parameter/cell_tone_variation = 0.1
+shader_parameter/ao_light_affect = 0.2

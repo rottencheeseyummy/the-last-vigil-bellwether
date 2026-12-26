@@ -1,0 +1,150 @@
+{
+ "room": "passage",
+ "markers": [
+  {
+   "name": "mk_hide_01",
+   "room": "passage",
+   "kind": "hide",
+   "position": [
+    33.8,
+    -8.0,
+    -61.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "blocked-up side opening, 0.75 m deep"
+  },
+  {
+   "name": "mk_puddle_01",
+   "room": "passage",
+   "kind": "puddle",
+   "position": [
+    31.6,
+    -8.02,
+    -56.5
+   ],
+   "radius": 0.9
+  },
+  {
+   "name": "mk_puddle_02",
+   "room": "passage",
+   "kind": "puddle",
+   "position": [
+    31.9,
+    -8.02,
+    -68.0
+   ],
+   "radius": 1.1
+  },
+  {
+   "name": "mk_puddle_03",
+   "room": "passage",
+   "kind": "puddle",
+   "position": [
+    24.6,
+    -8.02,
+    -73.7
+   ],
+   "radius": 0.9
+  },
+  {
+   "name": "mk_light_01",
+   "room": "passage",
+   "kind": "light",
+   "position": [
+    31.9,
+    -5.24,
+    -50.5
+   ],
+   "note": "bulkhead lamp on the crown"
+  },
+  {
+   "name": "mk_light_02",
+   "room": "passage",
+   "kind": "light",
+   "position": [
+    31.9,
+    -5.24,
+    -58.0
+   ],
+   "note": "bulkhead lamp on the crown"
+  },
+  {
+   "name": "mk_light_03",
+   "room": "passage",
+   "kind": "light",
+   "position": [
+    31.9,
+    -5.24,
+    -66.0
+   ],
+   "note": "bulkhead lamp on the crown"
+  },
+  {
+   "name": "mk_light_04",
+   "room": "passage",
+   "kind": "light",
+   "position": [
+    27.0,
+    -5.24,
+    -73.9
+   ],
+   "note": "bulkhead lamp on the crown"
+  },
+  {
+   "name": "mk_light_05",
+   "room": "passage",
+   "kind": "light",
+   "position": [
+    19.0,
+    -5.24,
+    -73.9
+   ],
+   "note": "bulkhead lamp on the crown"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "a_lane",
+   "x": [
+    31.0,
+    32.9
+   ],
+   "z": [
+    -75.2,
+    -47.6
+   ],
+   "floor": -8.0,
+   "note": "keep at least 1.2 m clear"
+  },
+  {
+   "name": "a_west_side",
+   "x": [
+    30.45,
+    30.9
+   ],
+   "z": [
+    -71,
+    -52
+   ],
+   "floor": -8.0,
+   "note": "crates against the wall"
+  },
+  {
+   "name": "b_lane",
+   "x": [
+    16.4,
+    30.4
+   ],
+   "z": [
+    -74.9,
+    -72.9
+   ],
+   "floor": -8.0,
+   "note": "keep clear"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "book_b": {
+   "tris": 650,
+   "materials": [
+    "book_cloth",
+    "paper_old",
+    "gold_leaf"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.129,
+  "height_y": 0.025,
+  "depth_z": 0.19
+ },
+ "aabb_godot": {
+  "min": [
+   -0.066,
+   0.0,
+   -0.095
+  ],
+  "max": [
+   0.062,
+   0.025,
+   0.095
+  ]
+ },
+ "triangles": 650,
+ "collision": false
+}

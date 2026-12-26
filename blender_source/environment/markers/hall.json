@@ -1,0 +1,542 @@
+{
+ "room": "hall",
+ "markers": [
+  {
+   "name": "mk_light_01",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    -5.0,
+    2.75,
+    -10.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_02",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    -5.0,
+    2.75,
+    -15.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_03",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    -5.0,
+    2.75,
+    -20.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_04",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    -5.0,
+    2.75,
+    -25.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_05",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    -5.0,
+    2.75,
+    -30.5
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_06",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    5.0,
+    2.75,
+    -10.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_07",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    5.0,
+    2.75,
+    -15.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_08",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    5.0,
+    2.75,
+    -20.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_09",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    5.0,
+    2.75,
+    -25.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_light_10",
+   "room": "hall",
+   "kind": "light",
+   "position": [
+    5.0,
+    2.75,
+    -30.5
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "bracket lamp on nave side of column"
+  },
+  {
+   "name": "mk_chandelier_01",
+   "room": "hall",
+   "kind": "chandelier",
+   "position": [
+    0,
+    9.5,
+    -12.9
+   ]
+  },
+  {
+   "name": "mk_chandelier_02",
+   "room": "hall",
+   "kind": "chandelier",
+   "position": [
+    0,
+    9.5,
+    -23.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_03",
+   "room": "hall",
+   "kind": "chandelier",
+   "position": [
+    0,
+    9.5,
+    -33.4
+   ]
+  },
+  {
+   "name": "mk_candle_01",
+   "room": "hall",
+   "kind": "candle",
+   "position": [
+    -2.79,
+    1.85,
+    -33.95
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "hall",
+   "kind": "candle",
+   "position": [
+    -2.79,
+    1.85,
+    -35.85
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "hall",
+   "kind": "hide",
+   "position": [
+    -9.3,
+    0.45,
+    -35.9
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ],
+   "note": "dark corner of the dais"
+  },
+  {
+   "name": "mk_hide_02",
+   "room": "hall",
+   "kind": "hide",
+   "position": [
+    -9.4,
+    0.0,
+    -7.0
+   ],
+   "facing": [
+    0,
+    0.0,
+    -1.0
+   ],
+   "note": "corner behind the first respond"
+  },
+  {
+   "name": "mk_candle_03",
+   "room": "hall",
+   "kind": "candle",
+   "position": [
+    2.79,
+    1.85,
+    -33.95
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_candle_04",
+   "room": "hall",
+   "kind": "candle",
+   "position": [
+    2.79,
+    1.85,
+    -35.85
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_hide_03",
+   "room": "hall",
+   "kind": "hide",
+   "position": [
+    9.3,
+    0.45,
+    -35.9
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ],
+   "note": "dark corner of the dais"
+  },
+  {
+   "name": "mk_hide_04",
+   "room": "hall",
+   "kind": "hide",
+   "position": [
+    9.4,
+    0.0,
+    -7.0
+   ],
+   "facing": [
+    0,
+    0.0,
+    -1.0
+   ],
+   "note": "corner behind the first respond"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "aisle_west_bay_1",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -10.0,
+    -6.9
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_west_bay_2",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -15.0,
+    -11.0
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_west_bay_3",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -20.0,
+    -16.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "aisle_west_bay_4",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -25.0,
+    -21.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "aisle_west_bay_5",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -30.0,
+    -26.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "aisle_west_bay_6",
+   "x": [
+    -9.75,
+    -8.0
+   ],
+   "z": [
+    -35.9,
+    -31.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "aisle_east_bay_1",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -10.0,
+    -6.9
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_east_bay_2",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -15.0,
+    -11.0
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_east_bay_3",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -20.0,
+    -16.0
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_east_bay_4",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -25.0,
+    -21.0
+   ],
+   "floor": 0,
+   "note": "against wall; keep door swing clear"
+  },
+  {
+   "name": "aisle_east_bay_5",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -30.0,
+    -26.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "aisle_east_bay_6",
+   "x": [
+    8.0,
+    9.75
+   ],
+   "z": [
+    -35.9,
+    -31.0
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "dais_west",
+   "x": [
+    -9.6,
+    -3.3
+   ],
+   "z": [
+    -36.2,
+    -33.9
+   ],
+   "floor": 0.45,
+   "note": "raised 0.45 m"
+  },
+  {
+   "name": "dais_east",
+   "x": [
+    3.3,
+    9.6
+   ],
+   "z": [
+    -36.2,
+    -33.9
+   ],
+   "floor": 0.45,
+   "note": "raised 0.45 m"
+  },
+  {
+   "name": "nave_centre_lane",
+   "x": [
+    -1.8,
+    1.8
+   ],
+   "z": [
+    -36.2,
+    -6.6
+   ],
+   "floor": 0,
+   "note": "keep open"
+  },
+  {
+   "name": "nave_west",
+   "x": [
+    -4.7,
+    -2.0
+   ],
+   "z": [
+    -32.4,
+    -7.5
+   ],
+   "floor": 0,
+   "note": "pews / chairs, keep 1.6 m cross lanes at y of doors"
+  },
+  {
+   "name": "nave_east",
+   "x": [
+    2.0,
+    4.7
+   ],
+   "z": [
+    -32.4,
+    -7.5
+   ],
+   "floor": 0,
+   "note": "pews / chairs"
+  }
+ ]
+}

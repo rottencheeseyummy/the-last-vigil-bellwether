@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="NightDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/night_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+number = 7
+title = "The Last Vigil"
+date_line = "Sunday, 13 November 1994"
+music = "mus_tension"
+dread = 1.0
+light_energy = 0.55
+failing_lights = 0.6
+fog_density = 0.034
+fog_tint = Color(0.48, 0.6, 0.58, 1)
+ambient_energy = 0.16
+roaming = true
+can_hunt = true
+roam_interval = Vector2(55, 95)
+hunt_speed = 3.2
+stalk_speed = 1.2
+sight_range = 15.0
+hearing = 1.2
+patience = 0.8
+seal_strength = 30.0
+ambient_interval = Vector2(30, 55)
+ambient_events = Array[StringName]([&"bearer_crossing", &"whisper", &"weeping", &"distant_bell"])

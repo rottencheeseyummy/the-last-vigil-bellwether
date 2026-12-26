@@ -1,0 +1,121 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="The Last Vigil: Seven Nights at Bellwether"
+config/description="First-person occult survival horror."
+config/version="1.0.0"
+run/main_scene="res://scenes/main_menu/main_menu.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TheLastVigil"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+SettingsManager="*res://scripts/core/settings_manager.gd"
+GameManager="*res://scripts/core/game_manager.gd"
+SaveManager="*res://scripts/save_system/save_manager.gd"
+AudioManager="*res://scripts/audio/audio_manager.gd"
+InventoryManager="*res://scripts/inventory/inventory_manager.gd"
+NightManager="*res://scripts/gameplay/night_manager.gd"
+HorrorEventDirector="*res://scripts/horror/horror_event_director.gd"
+
+[debug]
+
+gdscript/warnings/unused_signal=0
+gdscript/warnings/integer_division=0
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[importer_defaults]
+
+scene={
+"import_script/path": "res://scripts/tools/post_import.gd",
+"meshes/generate_lods": true
+}
+
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="player"
+3d_physics/layer_3="mourner"
+3d_physics/layer_4="interactable"
+3d_physics/layer_5="door"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=3
+environment/volumetric_fog/volume_size=80
+environment/volumetric_fog/volume_depth=80
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+anti_aliasing/quality/use_taa=true
+occlusion_culling/use_occlusion_culling=true
+
+[shader_globals]
+
+reveal_position={
+"type": "vec3",
+"value": Vector3(0, -1000, 0)
+}
+reveal_radius={
+"type": "float",
+"value": 0.0
+}
+reveal_strength={
+"type": "float",
+"value": 0.0
+}
+reveal_light_position={
+"type": "vec3",
+"value": Vector3(0, -1000, 0)
+}
+reveal_light_radius={
+"type": "float",
+"value": 0.0
+}
+reveal_light_strength={
+"type": "float",
+"value": 0.0
+}
+moon_strength={
+"type": "float",
+"value": 0.6
+}
+moon_color={
+"type": "color",
+"value": Color(0.62, 0.74, 0.92, 1)
+}
+lightning_strength={
+"type": "float",
+"value": 0.0
+}
+reduce_flashing={
+"type": "float",
+"value": 0.0
+}
+global_wetness={
+"type": "float",
+"value": 0.0
+}

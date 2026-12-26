@@ -1,0 +1,76 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "grandfather_clock": {
+   "tris": 18198,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "glass_clear",
+    "brass_aged",
+    "engraving_dark",
+    "ceramic"
+   ]
+  },
+  "hand_hour": {
+   "tris": 220,
+   "materials": [
+    "iron_black",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.857,
+    0.078
+   ],
+   "motion": "rotate about local Z (Godot); modelled pointing to 12; clockwise from the front = negative angle"
+  },
+  "hand_minute": {
+   "tris": 220,
+   "materials": [
+    "iron_black",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.857,
+    0.078
+   ],
+   "motion": "rotate about local Z (Godot); modelled pointing to 12; clockwise from the front = negative angle"
+  },
+  "pendulum": {
+   "tris": 470,
+   "materials": [
+    "wood_oak",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    1.53,
+    -0.015
+   ],
+   "motion": "swing about local Z (Godot), +/- 4 degrees"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.58,
+  "height_y": 2.664,
+  "depth_z": 0.348
+ },
+ "aabb_godot": {
+  "min": [
+   -0.29,
+   0.0,
+   -0.174
+  ],
+  "max": [
+   0.29,
+   2.664,
+   0.174
+  ]
+ },
+ "triangles": 19108,
+ "collision": true
+}

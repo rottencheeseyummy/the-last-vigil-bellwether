@@ -1,0 +1,173 @@
+{
+ "room": "office",
+ "markers": [
+  {
+   "name": "mk_window_01",
+   "room": "office",
+   "kind": "window",
+   "position": [
+    14.4,
+    1.9,
+    0.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_01",
+   "room": "office",
+   "kind": "chandelier",
+   "position": [
+    10.9,
+    3.35,
+    0.0
+   ],
+   "note": "office ceiling lamp"
+  },
+  {
+   "name": "mk_light_01",
+   "room": "office",
+   "kind": "light",
+   "position": [
+    7.42,
+    1.95,
+    -1.6
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_picture_01",
+   "room": "office",
+   "kind": "picture",
+   "position": [
+    9.2,
+    1.95,
+    -3.5
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "name": "mk_picture_02",
+   "room": "office",
+   "kind": "picture",
+   "position": [
+    12.6,
+    1.95,
+    -3.5
+   ],
+   "facing": [
+    0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "name": "mk_picture_03",
+   "room": "office",
+   "kind": "picture",
+   "position": [
+    9.4,
+    1.95,
+    3.5
+   ],
+   "facing": [
+    0,
+    0.0,
+    -1.0
+   ],
+   "size": [
+    1.0,
+    0.7
+   ]
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "office",
+   "kind": "hide",
+   "position": [
+    12,
+    0.0,
+    0.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ],
+   "note": "kneehole of the desk"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "desk",
+   "x": [
+    10.4,
+    12.9
+   ],
+   "z": [
+    -1.4,
+    1.4
+   ],
+   "floor": 0,
+   "note": "desk facing the door"
+  },
+  {
+   "name": "north_wall",
+   "x": [
+    7.7,
+    14.1
+   ],
+   "z": [
+    -3.4,
+    -2.7
+   ],
+   "floor": 0,
+   "note": "filing cabinets, bookcase"
+  },
+  {
+   "name": "south_wall",
+   "x": [
+    7.7,
+    14.1
+   ],
+   "z": [
+    2.7,
+    3.4
+   ],
+   "floor": 0,
+   "note": "sofa, safe, key cabinet"
+  },
+  {
+   "name": "door_swing",
+   "x": [
+    7.4,
+    8.8
+   ],
+   "z": [
+    -0.9,
+    0.9
+   ],
+   "floor": 0,
+   "note": "keep clear"
+  }
+ ]
+}

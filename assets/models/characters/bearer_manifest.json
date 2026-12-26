@@ -1,0 +1,109 @@
+{
+ "file": "bearer.glb",
+ "facing": "+Z (Godot)",
+ "fps": 30,
+ "triangles": {
+  "total": 39820,
+  "Bearer_Coat": 10956,
+  "Bearer_Hands": 7928,
+  "Bearer_Head": 8812,
+  "Bearer_Legs": 12124
+ },
+ "materials": [
+  "bearer_suit",
+  "bearer_gloves",
+  "bearer_wrap"
+ ],
+ "animations": {
+  "idle": {
+   "length": 6.0,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "walk": {
+   "length": 1.2667,
+   "loop": true,
+   "intended_speed": 0.75,
+   "step_phases": [
+    0.0,
+    0.5
+   ],
+   "in_glb": true
+  },
+  "stand_carry": {
+   "length": 5.0,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "turn": {
+   "length": 2.5,
+   "loop": false,
+   "intended_speed": 0.0,
+   "yaw_total": 180,
+   "key_moments": {
+    "body_follows": 0.6
+   },
+   "in_glb": true
+  }
+ },
+ "shape_keys": [],
+ "bones": [
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "forearm_l",
+  "forearm_twist_l",
+  "hand_l",
+  "thumb_1_l",
+  "thumb_2_l",
+  "thumb_3_l",
+  "index_1_l",
+  "index_2_l",
+  "index_3_l",
+  "middle_1_l",
+  "middle_2_l",
+  "middle_3_l",
+  "ring_1_l",
+  "ring_2_l",
+  "ring_3_l",
+  "pinky_1_l",
+  "pinky_2_l",
+  "pinky_3_l",
+  "clavicle_r",
+  "upperarm_r",
+  "forearm_r",
+  "forearm_twist_r",
+  "hand_r",
+  "thumb_1_r",
+  "thumb_2_r",
+  "thumb_3_r",
+  "index_1_r",
+  "index_2_r",
+  "index_3_r",
+  "middle_1_r",
+  "middle_2_r",
+  "middle_3_r",
+  "ring_1_r",
+  "ring_2_r",
+  "ring_3_r",
+  "pinky_1_r",
+  "pinky_2_r",
+  "pinky_3_r",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r"
+ ],
+ "chains": {}
+}

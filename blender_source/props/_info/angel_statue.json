@@ -1,0 +1,33 @@
+{
+ "category": "statues",
+ "mount": "floor",
+ "objects": {
+  "angel_statue": {
+   "tris": 34636,
+   "materials": [
+    "marble_white",
+    "stone_carved"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.823,
+  "height_y": 1.357,
+  "depth_z": 0.898
+ },
+ "aabb_godot": {
+  "min": [
+   -0.383,
+   -0.003,
+   -0.403
+  ],
+  "max": [
+   0.44,
+   1.353,
+   0.496
+  ]
+ },
+ "triangles": 34636,
+ "collision": true
+}

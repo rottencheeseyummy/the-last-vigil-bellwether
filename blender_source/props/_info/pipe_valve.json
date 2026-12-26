@@ -1,0 +1,56 @@
+{
+ "category": "maintenance",
+ "mount": "wall",
+ "objects": {
+  "pipe_valve": {
+   "tris": 3920,
+   "materials": [
+    "iron_rust",
+    "iron_black",
+    "brass_aged"
+   ]
+  },
+  "wheel": {
+   "tris": 1104,
+   "materials": [
+    "iron_rust",
+    "brass_aged"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.0,
+    0.432
+   ],
+   "motion": "turns about local Z (Godot) on the stem"
+  }
+ },
+ "markers": {
+  "mk_drip": [
+   0.0,
+   -0.09,
+   0.17
+  ]
+ },
+ "size_m": {
+  "width_x": 1.2,
+  "height_y": 0.255,
+  "depth_z": 0.446
+ },
+ "aabb_godot": {
+  "min": [
+   -0.6,
+   -0.128,
+   -0.0
+  ],
+  "max": [
+   0.6,
+   0.128,
+   0.446
+  ]
+ },
+ "triangles": 5024,
+ "collision": true,
+ "notes": {
+  "pipe_axis": "pipe runs along X, 0.17 m off the wall, 1.2 m long, both ends open to continue"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "file": "crane.glb",
+ "facing": "+Z (Godot)",
+ "fps": 30,
+ "triangles": {
+  "total": 85088,
+  "Crane_Coat": 16628,
+  "Crane_Hair": 27604,
+  "Crane_Hands": 8768,
+  "Crane_Head": 24752,
+  "Crane_Keys": 888,
+  "Crane_Legs": 6448
+ },
+ "materials": [
+  "crane_coat",
+  "crane_hair",
+  "crane_skin",
+  "crane_face",
+  "mourner_mouth",
+  "crane_eye",
+  "mourner_cornea",
+  "mourner_hair",
+  "crane_teeth",
+  "mourner_metal",
+  "crane_shoes"
+ ],
+ "animations": {
+  "idle": {
+   "length": 5.0,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "talk": {
+   "length": 6.0,
+   "loop": true,
+   "intended_speed": 0.0,
+   "in_glb": true
+  },
+  "gesture_keys": {
+   "length": 3.9667,
+   "loop": false,
+   "intended_speed": 0.0,
+   "key_moments": {
+    "keys_offered": 1.1,
+    "hand_returns": 2.6
+   },
+   "in_glb": true
+  },
+  "walk": {
+   "length": 1.0,
+   "loop": true,
+   "intended_speed": 1.24,
+   "step_phases": [
+    0.0,
+    0.5
+   ],
+   "in_glb": true
+  }
+ },
+ "shape_keys": [
+  "blink",
+  "jaw_open"
+ ],
+ "bones": [
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "jaw",
+  "eye_l",
+  "eye_r",
+  "clavicle_l",
+  "upperarm_l",
+  "forearm_l",
+  "forearm_twist_l",
+  "hand_l",
+  "thumb_1_l",
+  "thumb_2_l",
+  "thumb_3_l",
+  "index_1_l",
+  "index_2_l",
+  "index_3_l",
+  "middle_1_l",
+  "middle_2_l",
+  "middle_3_l",
+  "ring_1_l",
+  "ring_2_l",
+  "ring_3_l",
+  "pinky_1_l",
+  "pinky_2_l",
+  "pinky_3_l",
+  "clavicle_r",
+  "upperarm_r",
+  "forearm_r",
+  "forearm_twist_r",
+  "hand_r",
+  "thumb_1_r",
+  "thumb_2_r",
+  "thumb_3_r",
+  "index_1_r",
+  "index_2_r",
+  "index_3_r",
+  "middle_1_r",
+  "middle_2_r",
+  "middle_3_r",
+  "ring_1_r",
+  "ring_2_r",
+  "ring_3_r",
+  "pinky_1_r",
+  "pinky_2_r",
+  "pinky_3_r",
+  "keys_r",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r"
+ ],
+ "chains": {}
+}

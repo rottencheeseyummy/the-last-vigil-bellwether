@@ -1,0 +1,38 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "reception_desk": {
+   "tris": 27652,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "leather_old",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 3.154,
+  "height_y": 1.034,
+  "depth_z": 1.009
+ },
+ "aabb_godot": {
+  "min": [
+   -1.577,
+   0.0,
+   -0.455
+  ],
+  "max": [
+   1.577,
+   1.034,
+   0.554
+  ]
+ },
+ "triangles": 27652,
+ "collision": true,
+ "notes": {
+  "use": "Visitors stand on the +Z side; staff knee space, drawers and writing shelf on the -Z side. Writing shelf top y=0.77, counter top y=1.034."
+ }
+}

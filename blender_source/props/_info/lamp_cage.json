@@ -1,0 +1,41 @@
+{
+ "category": "maintenance",
+ "mount": "wall",
+ "objects": {
+  "lamp_cage": {
+   "tris": 2816,
+   "materials": [
+    "iron_black",
+    "glass_frosted",
+    "bulb_warm",
+    "iron_rust"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.0,
+   0.15
+  ]
+ },
+ "size_m": {
+  "width_x": 0.19,
+  "height_y": 0.537,
+  "depth_z": 0.129
+ },
+ "aabb_godot": {
+  "min": [
+   -0.095,
+   -0.137,
+   -0.0
+  ],
+  "max": [
+   0.095,
+   0.4,
+   0.129
+  ]
+ },
+ "triangles": 2816,
+ "collision": false
+}

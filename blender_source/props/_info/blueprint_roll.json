@@ -1,0 +1,33 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "blueprint_roll": {
+   "tris": 1876,
+   "materials": [
+    "paper_old",
+    "rope"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.62,
+  "height_y": 0.058,
+  "depth_z": 0.159
+ },
+ "aabb_godot": {
+  "min": [
+   -0.31,
+   0.0,
+   -0.079
+  ],
+  "max": [
+   0.31,
+   0.058,
+   0.079
+  ]
+ },
+ "triangles": 1876,
+ "collision": false
+}

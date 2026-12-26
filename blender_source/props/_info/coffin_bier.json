@@ -1,0 +1,38 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "coffin_bier": {
+   "tris": 12212,
+   "materials": [
+    "wood_oak",
+    "iron_black",
+    "brass_aged",
+    "wood_panel"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 2.241,
+  "height_y": 0.627,
+  "depth_z": 0.697
+ },
+ "aabb_godot": {
+  "min": [
+   -1.12,
+   0.001,
+   -0.333
+  ],
+  "max": [
+   1.12,
+   0.628,
+   0.364
+  ]
+ },
+ "triangles": 12212,
+ "collision": true,
+ "notes": {
+  "coffin_rest_height": 0.62
+ }
+}

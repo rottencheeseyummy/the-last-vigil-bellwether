@@ -1,0 +1,38 @@
+{
+ "category": "crypt",
+ "mount": "wall",
+ "objects": {
+  "wreath_dead": {
+   "tris": 11472,
+   "materials": [
+    "timber_rot",
+    "leather_old",
+    "paper_old",
+    "velvet_black"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.629,
+  "height_y": 0.744,
+  "depth_z": 0.141
+ },
+ "aabb_godot": {
+  "min": [
+   -0.309,
+   -0.456,
+   -0.016
+  ],
+  "max": [
+   0.32,
+   0.289,
+   0.125
+  ]
+ },
+ "triangles": 11472,
+ "collision": false,
+ "notes": {
+  "use": "hangs on a wall or lies flat when rotated -90 degrees about X"
+ }
+}

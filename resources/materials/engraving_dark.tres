@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/engraving_dark_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/engraving_dark_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/engraving_dark_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_detail_mineral_normal.png" id="6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/tex_detail_normal = ExtResource("6")
+shader_parameter/macro_albedo = 0.1
+shader_parameter/specular_level = 0.3
+shader_parameter/wear_strength = 0.25
+shader_parameter/dust_amount = 0.3
+shader_parameter/detail_scale = 10.0
+shader_parameter/detail_strength = 0.3

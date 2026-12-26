@@ -1,0 +1,33 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "pew_bench": {
+   "tris": 3904,
+   "materials": [
+    "wood_oak",
+    "wood_panel"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 2.23,
+  "height_y": 1.13,
+  "depth_z": 0.575
+ },
+ "aabb_godot": {
+  "min": [
+   -1.115,
+   -0.001,
+   -0.29
+  ],
+  "max": [
+   1.115,
+   1.129,
+   0.286
+  ]
+ },
+ "triangles": 3904,
+ "collision": true
+}

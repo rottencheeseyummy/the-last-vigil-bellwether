@@ -1,0 +1,192 @@
+{
+ "room": "stair_main",
+ "markers": [
+  {
+   "name": "mk_candle_01",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    -2.1,
+    0.32,
+    -39.2
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_02",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    -2.1,
+    -1.28,
+    -42.0
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_03",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    -2.1,
+    -2.88,
+    -44.8
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_04",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    -2.1,
+    -4.48,
+    -47.6
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_05",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    -2.1,
+    -6.08,
+    -50.4
+   ],
+   "facing": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_06",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    2.1,
+    0.32,
+    -39.2
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_07",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    2.1,
+    -1.28,
+    -42.0
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_08",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    2.1,
+    -2.88,
+    -44.8
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_09",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    2.1,
+    -4.48,
+    -47.6
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_candle_10",
+   "room": "stair_main",
+   "kind": "candle",
+   "position": [
+    2.1,
+    -6.08,
+    -50.4
+   ],
+   "facing": [
+    -1,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_01",
+   "room": "stair_main",
+   "kind": "light",
+   "position": [
+    0,
+    3.35,
+    -37.6
+   ],
+   "note": "ceiling lamp, top landing"
+  },
+  {
+   "name": "mk_light_02",
+   "room": "stair_main",
+   "kind": "light",
+   "position": [
+    0,
+    -4.65,
+    -52.0
+   ],
+   "note": "ceiling lamp, bottom landing"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "stair",
+   "x": [
+    -1.6,
+    1.6
+   ],
+   "z": [
+    -52.8,
+    -36.8
+   ],
+   "floor": 0,
+   "note": "keep open"
+  }
+ ]
+}

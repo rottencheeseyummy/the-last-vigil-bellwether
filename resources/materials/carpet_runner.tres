@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/fabric.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/carpet_runner_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/carpet_runner_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/carpet_runner_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/uv_scale = 2.0
+shader_parameter/macro_albedo = 0.34
+shader_parameter/macro_roughness = 0.0
+shader_parameter/sheen_color = Color(0.5412, 0.4157, 0.3529, 1)
+shader_parameter/sheen_strength = 0.22
+shader_parameter/sheen_roughness = 0.5
+shader_parameter/wrap = 0.35
+shader_parameter/dust_amount = 0.15
+shader_parameter/dirt_strength = 0.8
+shader_parameter/specular_level = 0.1
+shader_parameter/ao_light_affect = 0.4

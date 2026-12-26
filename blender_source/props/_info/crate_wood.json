@@ -1,0 +1,36 @@
+{
+ "category": "maintenance",
+ "mount": "floor",
+ "objects": {
+  "crate_wood": {
+   "tris": 2794,
+   "materials": [
+    "wood_floor",
+    "iron_rust",
+    "timber_rot",
+    "rope",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.837,
+  "height_y": 0.52,
+  "depth_z": 0.567
+ },
+ "aabb_godot": {
+  "min": [
+   -0.418,
+   -0.001,
+   -0.283
+  ],
+  "max": [
+   0.419,
+   0.518,
+   0.283
+  ]
+ },
+ "triangles": 2794,
+ "collision": true
+}

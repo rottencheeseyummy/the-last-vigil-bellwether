@@ -1,0 +1,34 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "armchair": {
+   "tris": 11476,
+   "materials": [
+    "wood_panel",
+    "leather_old",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.756,
+  "height_y": 1.142,
+  "depth_z": 0.722
+ },
+ "aabb_godot": {
+  "min": [
+   -0.379,
+   -0.004,
+   -0.388
+  ],
+  "max": [
+   0.378,
+   1.138,
+   0.335
+  ]
+ },
+ "triangles": 11476,
+ "collision": true
+}

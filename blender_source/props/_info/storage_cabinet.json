@@ -1,0 +1,36 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "storage_cabinet": {
+   "tris": 3952,
+   "materials": [
+    "metal_painted",
+    "iron_black",
+    "brass_aged",
+    "engraving_dark",
+    "paper_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.936,
+  "height_y": 1.902,
+  "depth_z": 0.49
+ },
+ "aabb_godot": {
+  "min": [
+   -0.468,
+   0.0,
+   -0.23
+  ],
+  "max": [
+   0.468,
+   1.902,
+   0.26
+  ]
+ },
+ "triangles": 3952,
+ "collision": true
+}

@@ -1,0 +1,35 @@
+{
+ "category": "archive",
+ "mount": "floor",
+ "objects": {
+  "table_reading": {
+   "tris": 5912,
+   "materials": [
+    "wood_oak",
+    "leather_old",
+    "gold_leaf",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 2.218,
+  "height_y": 0.777,
+  "depth_z": 0.968
+ },
+ "aabb_godot": {
+  "min": [
+   -1.109,
+   0.0,
+   -0.484
+  ],
+  "max": [
+   1.109,
+   0.777,
+   0.484
+  ]
+ },
+ "triangles": 5912,
+ "collision": true
+}

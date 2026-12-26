@@ -1,0 +1,34 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "console_table": {
+   "tris": 8618,
+   "materials": [
+    "marble_dark_floor",
+    "wood_oak",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.336,
+  "height_y": 0.856,
+  "depth_z": 0.436
+ },
+ "aabb_godot": {
+  "min": [
+   -0.668,
+   0.0,
+   -0.218
+  ],
+  "max": [
+   0.668,
+   0.856,
+   0.218
+  ]
+ },
+ "triangles": 8618,
+ "collision": true
+}

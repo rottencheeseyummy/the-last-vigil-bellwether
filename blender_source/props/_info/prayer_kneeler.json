@@ -1,0 +1,37 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "prayer_kneeler": {
+   "tris": 5042,
+   "materials": [
+    "wood_oak",
+    "velvet_black",
+    "wood_panel",
+    "leather_old",
+    "gold_leaf",
+    "paper_old"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.64,
+  "height_y": 0.94,
+  "depth_z": 0.506
+ },
+ "aabb_godot": {
+  "min": [
+   -0.32,
+   -0.0,
+   -0.235
+  ],
+  "max": [
+   0.32,
+   0.94,
+   0.271
+  ]
+ },
+ "triangles": 5042,
+ "collision": true
+}

@@ -1,0 +1,16 @@
+[gd_resource type="ORMMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/characters/hands_albedo.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/characters/hands_orm.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/characters/hands_normal.png" id="3"]
+
+[resource]
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+normal_scale = 1.0
+metallic_specular = 0.42
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.28
+subsurf_scatter_skin_mode = true

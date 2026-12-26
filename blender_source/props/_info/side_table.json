@@ -1,0 +1,32 @@
+{
+ "category": "entrance",
+ "mount": "floor",
+ "objects": {
+  "side_table": {
+   "tris": 5156,
+   "materials": [
+    "wood_panel"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.564,
+  "height_y": 0.69,
+  "depth_z": 0.578
+ },
+ "aabb_godot": {
+  "min": [
+   -0.282,
+   -0.002,
+   -0.282
+  ],
+  "max": [
+   0.282,
+   0.688,
+   0.296
+  ]
+ },
+ "triangles": 5156,
+ "collision": true
+}

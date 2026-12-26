@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surface_master.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/plaster_aged_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/plaster_aged_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/plaster_aged_orm.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_macro_noise.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/plaster_aged_height.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/textures/materials/_detail_mineral_normal.png" id="7"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex_albedo = ExtResource("2")
+shader_parameter/tex_normal = ExtResource("3")
+shader_parameter/tex_orm = ExtResource("4")
+shader_parameter/tex_macro = ExtResource("5")
+shader_parameter/tex_height = ExtResource("6")
+shader_parameter/tex_detail_normal = ExtResource("7")
+shader_parameter/detile_mode = 4
+shader_parameter/stain_amount = 0.75
+shader_parameter/stain_color = Color(0.7216, 0.6118, 0.4471, 1)
+shader_parameter/macro_albedo = 0.36
+shader_parameter/macro_roughness = 0.05
+shader_parameter/specular_level = 0.3
+shader_parameter/wear_color = Color(0.6627, 0.6235, 0.5451, 1)
+shader_parameter/wear_roughness = 0.9
+shader_parameter/dust_amount = 0.35
+shader_parameter/porosity = 0.8
+shader_parameter/detail_scale = 8.0
+shader_parameter/detail_strength = 0.18

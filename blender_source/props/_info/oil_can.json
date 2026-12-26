@@ -1,0 +1,35 @@
+{
+ "category": "maintenance",
+ "mount": "floor",
+ "objects": {
+  "oil_can": {
+   "tris": 3018,
+   "materials": [
+    "metal_painted",
+    "brass_aged",
+    "paper_old",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.229,
+  "height_y": 0.287,
+  "depth_z": 0.113
+ },
+ "aabb_godot": {
+  "min": [
+   -0.087,
+   0.0,
+   -0.055
+  ],
+  "max": [
+   0.142,
+   0.287,
+   0.058
+  ]
+ },
+ "triangles": 3018,
+ "collision": false
+}

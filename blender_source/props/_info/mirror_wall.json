@@ -1,0 +1,45 @@
+{
+ "category": "crypt",
+ "mount": "wall",
+ "objects": {
+  "mirror_wall": {
+   "tris": 9756,
+   "materials": [
+    "gold_leaf",
+    "engraving_dark"
+   ]
+  },
+  "glass": {
+   "tris": 444,
+   "materials": [
+    "glass_clear"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.0,
+    0.012
+   ],
+   "motion": "separate pane"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.788,
+  "height_y": 1.028,
+  "depth_z": 0.066
+ },
+ "aabb_godot": {
+  "min": [
+   -0.394,
+   -0.514,
+   -0.0
+  ],
+  "max": [
+   0.394,
+   0.514,
+   0.066
+  ]
+ },
+ "triangles": 10200,
+ "collision": false
+}

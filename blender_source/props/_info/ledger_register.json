@@ -1,0 +1,39 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "ledger_register": {
+   "tris": 6604,
+   "materials": [
+    "leather_old",
+    "brass_aged",
+    "paper_old",
+    "engraving_dark",
+    "carpet_runner"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.697,
+  "height_y": 0.047,
+  "depth_z": 0.573
+ },
+ "aabb_godot": {
+  "min": [
+   -0.349,
+   -0.0,
+   -0.238
+  ],
+  "max": [
+   0.349,
+   0.047,
+   0.335
+  ]
+ },
+ "triangles": 6604,
+ "collision": false,
+ "notes": {
+  "struck_line": "right page, eighth entry is struck through"
+ }
+}

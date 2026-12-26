@@ -1,0 +1,40 @@
+{
+ "category": "entrance",
+ "mount": "wall",
+ "objects": {
+  "wall_sconce": {
+   "tris": 3562,
+   "materials": [
+    "brass_aged",
+    "wax",
+    "bulb_warm"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.16,
+   0.12
+  ]
+ },
+ "size_m": {
+  "width_x": 0.274,
+  "height_y": 0.421,
+  "depth_z": 0.168
+ },
+ "aabb_godot": {
+  "min": [
+   -0.137,
+   -0.17,
+   -0.0
+  ],
+  "max": [
+   0.137,
+   0.251,
+   0.168
+  ]
+ },
+ "triangles": 3562,
+ "collision": false
+}

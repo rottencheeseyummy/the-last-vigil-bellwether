@@ -1,0 +1,51 @@
+{
+  "comment": "Single source of truth. Godot coordinates in metres: +X east, +Y up, -Z north. Blender = (x, -z, y). bounds are INTERIOR faces; walls between rooms are 0.4 m thick.",
+  "rooms": {
+    "entrance":      {"x": [-7, 7],        "z": [-6, 6],          "floor": 0,   "height": 7.0},
+    "hall":          {"x": [-10, 10],      "z": [-36.4, -6.4],    "floor": 0,   "height": 10.0},
+    "office":        {"x": [7.4, 14.4],    "z": [-3.5, 3.5],      "floor": 0,   "height": 3.4},
+    "archive":       {"x": [-22.4, -10.4], "z": [-24, -14],       "floor": 0,   "height": 4.0},
+    "corridor":      {"x": [10.4, 13.6],   "z": [-50.4, -8.4],    "floor": 0,   "height": 3.6},
+    "mourning":      {"x": [14, 20],       "z": [-22, -15],       "floor": 0,   "height": 3.6},
+    "maintenance":   {"x": [14, 20],       "z": [-34, -28],       "floor": 0,   "height": 3.2},
+    "stair_main":    {"x": [-2, 2],        "z": [-52.8, -36.8],   "floor": 0,   "floor_end": -8, "height": 3.6, "descends": "-z", "landing": 1.0},
+    "crypt":         {"x": [-16, 16],      "z": [-93.2, -53.2],   "floor": -8,  "height": 8.5},
+    "unnamed":       {"x": [-24.4, -16.4], "z": [-78, -70],       "floor": -8,  "height": 4.0},
+    "stair_service": {"x": [14, 30],       "z": [-50.4, -47.4],   "floor": 0,   "floor_end": -8, "height": 2.8, "descends": "+x", "landing": 1.0},
+    "passage":       {"segments": [{"x": [30.4, 33.4], "z": [-75.4, -47.4]}, {"x": [16.4, 30.4], "z": [-75.4, -72.4]}], "floor": -8, "height": 2.8},
+    "stair_deep":    {"x": [-2, 2],        "z": [-101.6, -93.6],  "floor": -8,  "floor_end": -12, "height": 3.2, "descends": "-z", "landing": 1.0},
+    "sealed":        {"shape": "round", "center": [0, -112], "radius": 10, "floor": -12, "height": 12.0}
+  },
+  "openings": {
+    "D_ENTRANCE": {"pos": [0, 0, 6.2],        "normal": "z", "w": 2.4, "h": 3.2, "door": "door_double_oak", "rooms": ["entrance"]},
+    "D_HALL":     {"pos": [0, 0, -6.2],       "normal": "z", "w": 2.4, "h": 3.2, "door": "door_double_oak", "rooms": ["entrance", "hall"]},
+    "D_OFFICE":   {"pos": [7.2, 0, 0],        "normal": "x", "w": 1.1, "h": 2.3, "door": "door_panel", "rooms": ["entrance", "office"]},
+    "D_ARCHIVE":  {"pos": [-10.2, 0, -19],    "normal": "x", "w": 1.1, "h": 2.3, "door": "door_panel", "rooms": ["hall", "archive"]},
+    "D_CORRIDOR": {"pos": [10.2, 0, -12],     "normal": "x", "w": 1.1, "h": 2.3, "door": "door_frosted", "rooms": ["hall", "corridor"]},
+    "D_MOURNING": {"pos": [13.8, 0, -18.5],   "normal": "x", "w": 1.1, "h": 2.3, "door": "door_panel", "rooms": ["corridor", "mourning"]},
+    "D_MAINT":    {"pos": [13.8, 0, -31],     "normal": "x", "w": 1.1, "h": 2.3, "door": "door_panel", "rooms": ["corridor", "maintenance"]},
+    "D_SERVICE":  {"pos": [13.8, 0, -48.9],   "normal": "x", "w": 1.1, "h": 2.3, "door": "door_iron", "rooms": ["corridor", "stair_service"]},
+    "D_STAIR":    {"pos": [0, 0, -36.6],      "normal": "z", "w": 2.4, "h": 3.2, "door": "door_double_iron", "rooms": ["hall", "stair_main"]},
+    "D_CRYPT":    {"pos": [0, -8, -53.0],     "normal": "z", "w": 2.4, "h": 3.2, "door": "door_double_iron", "rooms": ["stair_main", "crypt"]},
+    "D_PASSTOP":  {"pos": [30.2, -8, -48.9],  "normal": "x", "w": 1.1, "h": 2.3, "door": null, "rooms": ["stair_service", "passage"]},
+    "D_PASSAGE":  {"pos": [16.2, -8, -73.9],  "normal": "x", "w": 1.1, "h": 2.3, "door": "door_stone_hidden", "rooms": ["crypt", "passage"]},
+    "D_UNNAMED":  {"pos": [-16.2, -8, -74],   "normal": "x", "w": 1.6, "h": 2.6, "door": "door_stone_slab", "rooms": ["crypt", "unnamed"]},
+    "D_DEEP":     {"pos": [0, -8, -93.4],     "normal": "z", "w": 1.6, "h": 2.6, "door": "door_stone_slab", "rooms": ["crypt", "stair_deep"]},
+    "D_SEALED":   {"pos": [0, -12, -101.8],   "normal": "z", "w": 1.6, "h": 2.6, "door": null, "rooms": ["stair_deep", "sealed"]}
+  },
+  "crypts": {
+    "comment": "12 hero crypts, wall tombs along the long crypt walls. x = wall, z = centre. Fronts face the nave.",
+    "W1": {"x": -16, "z": -58, "name": "JOSIAH BELLWETHER",     "dates": "1841 - 1919"},
+    "W2": {"x": -16, "z": -63, "name": "TEMPERANCE BELLWETHER", "dates": "1849 - 1912"},
+    "W3": {"x": -16, "z": -68, "name": "ALDEN BELLWETHER",      "dates": "1868 - 1918"},
+    "W4": {"x": -16, "z": -80, "name": "CONSTANCE BELLWETHER",  "dates": "1890 - 1918"},
+    "W5": {"x": -16, "z": -85, "name": "EZRA BELLWETHER",       "dates": "1893 - 1918"},
+    "W6": {"x": -16, "z": -90, "name": "LYDIA BELLWETHER",      "dates": "1871 - 1931"},
+    "E1": {"x": 16,  "z": -58, "name": "CORNELIUS BELLWETHER",  "dates": "1838 - 1909"},
+    "E2": {"x": 16,  "z": -63, "name": "PRUDENCE BELLWETHER",   "dates": "1866 - 1918"},
+    "E3": {"x": 16,  "z": -68, "name": "SILAS BELLWETHER",      "dates": "1872 - 1944"},
+    "E4": {"x": 16,  "z": -80, "name": "HESTER BELLWETHER",     "dates": "1875 - 1918"},
+    "E5": {"x": 16,  "z": -85, "name": "THADDEUS BELLWETHER",   "dates": "1899 - 1918"},
+    "E6": {"x": 16,  "z": -90, "name": "",                      "dates": ""}
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "category": "crypt",
+ "mount": "floor",
+ "objects": {
+  "coffin_oak": {
+   "tris": 11134,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "brass_aged",
+    "velvet_black"
+   ]
+  },
+  "lid": {
+   "tris": 3850,
+   "materials": [
+    "wood_oak",
+    "brass_aged",
+    "engraving_dark"
+   ],
+   "pivot_godot": [
+    0.0,
+    0.389,
+    -0.335
+   ],
+   "motion": "pivot on the back long edge at lid underside: hinge about local X (Godot) or slide freely; closed as modelled"
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 2.104,
+  "height_y": 0.51,
+  "depth_z": 0.736
+ },
+ "aabb_godot": {
+  "min": [
+   -1.052,
+   0.0,
+   -0.368
+  ],
+  "max": [
+   1.052,
+   0.51,
+   0.368
+  ]
+ },
+ "triangles": 14984,
+ "collision": true,
+ "notes": {
+  "opening": "padded interior is modelled; head end is at -X"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "category": "archive",
+ "mount": "hang",
+ "objects": {
+  "lamp_ceiling_archive": {
+   "tris": 3822,
+   "materials": [
+    "iron_black",
+    "rope",
+    "metal_painted",
+    "ceramic",
+    "bulb_warm"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   -1.11,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.372,
+  "height_y": 1.102,
+  "depth_z": 0.372
+ },
+ "aabb_godot": {
+  "min": [
+   -0.186,
+   -1.102,
+   -0.186
+  ],
+  "max": [
+   0.186,
+   0.0,
+   0.186
+  ]
+ },
+ "triangles": 3822,
+ "collision": false
+}

@@ -1,0 +1,248 @@
+{
+ "room": "entrance",
+ "markers": [
+  {
+   "name": "mk_window_01",
+   "room": "entrance",
+   "kind": "window",
+   "position": [
+    3.55,
+    2.6,
+    6.0
+   ],
+   "facing": [
+    0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_window_02",
+   "room": "entrance",
+   "kind": "window",
+   "position": [
+    -3.55,
+    2.6,
+    6.0
+   ],
+   "facing": [
+    0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_light_01",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    6.3,
+    3.1,
+    5.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_light_02",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    -6.3,
+    3.1,
+    5.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "mk_light_03",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    -4.4,
+    3.1,
+    -5.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_light_04",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    4.4,
+    3.1,
+    -5.98
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_light_05",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    6.98,
+    3.1,
+    -3.1
+   ],
+   "facing": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_06",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    6.98,
+    3.1,
+    3.1
+   ],
+   "facing": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_07",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    -6.98,
+    3.1,
+    3.1
+   ],
+   "facing": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_08",
+   "room": "entrance",
+   "kind": "light",
+   "position": [
+    -6.98,
+    3.1,
+    -3.1
+   ],
+   "facing": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_chandelier_01",
+   "room": "entrance",
+   "kind": "chandelier",
+   "position": [
+    0,
+    6.64,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "entrance",
+   "kind": "hide",
+   "position": [
+    -6.4,
+    0.0,
+    5.4
+   ],
+   "facing": [
+    1,
+    0.0,
+    -1.0
+   ],
+   "note": "corner beside the window"
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "west_wall",
+   "x": [
+    -6.4,
+    -4.2
+   ],
+   "z": [
+    -4.8,
+    4.8
+   ],
+   "floor": 0,
+   "note": "bench, umbrella stand, long-case clock"
+  },
+  {
+   "name": "east_wall_south",
+   "x": [
+    4.4,
+    6.4
+   ],
+   "z": [
+    1.2,
+    4.8
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "east_wall_north",
+   "x": [
+    4.4,
+    6.4
+   ],
+   "z": [
+    -4.8,
+    -1.2
+   ],
+   "floor": 0,
+   "note": ""
+  },
+  {
+   "name": "centre",
+   "x": [
+    -1.7,
+    1.7
+   ],
+   "z": [
+    -1.7,
+    1.7
+   ],
+   "floor": 0,
+   "note": "medallion, keep open"
+  },
+  {
+   "name": "lane",
+   "x": [
+    -1.6,
+    1.6
+   ],
+   "z": [
+    -6,
+    6
+   ],
+   "floor": 0,
+   "note": "door to door, keep open"
+  }
+ ]
+}

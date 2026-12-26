@@ -1,0 +1,43 @@
+{
+ "category": "entrance",
+ "mount": "wall",
+ "objects": {
+  "painting_05": {
+   "tris": 5576,
+   "materials": [
+    "wood_oak",
+    "gold_leaf",
+    "painting_05",
+    "timber_rot",
+    "brass_aged"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 1.091,
+  "height_y": 1.391,
+  "depth_z": 0.069
+ },
+ "aabb_godot": {
+  "min": [
+   -0.545,
+   -0.696,
+   -0.0
+  ],
+  "max": [
+   0.545,
+   0.696,
+   0.069
+  ]
+ },
+ "triangles": 5576,
+ "collision": false,
+ "notes": {
+  "canvas_m": [
+   0.9,
+   1.2
+  ],
+  "canvas_uv": "u left->right, v bottom->top, full 0..1"
+ }
+}

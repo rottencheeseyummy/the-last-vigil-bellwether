@@ -1,0 +1,227 @@
+{
+ "room": "archive",
+ "markers": [
+  {
+   "name": "mk_window_01",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -20.0,
+    3.05,
+    -24.0
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_window_02",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -16.4,
+    3.05,
+    -24.0
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_window_03",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -12.8,
+    3.05,
+    -24.0
+   ],
+   "facing": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "mk_window_04",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -22.4,
+    3.05,
+    -16.2
+   ],
+   "facing": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_window_05",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -22.4,
+    3.05,
+    -19.0
+   ],
+   "facing": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_window_06",
+   "room": "archive",
+   "kind": "window",
+   "position": [
+    -22.4,
+    3.05,
+    -21.8
+   ],
+   "facing": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "mk_light_01",
+   "room": "archive",
+   "kind": "light",
+   "position": [
+    -20.9,
+    3.82,
+    -19.1
+   ],
+   "facing": [
+    0,
+    -1.0,
+    0.0
+   ],
+   "note": "pendant from joist"
+  },
+  {
+   "name": "mk_light_02",
+   "room": "archive",
+   "kind": "light",
+   "position": [
+    -17.9,
+    3.82,
+    -19.1
+   ],
+   "facing": [
+    0,
+    -1.0,
+    0.0
+   ],
+   "note": "pendant from joist"
+  },
+  {
+   "name": "mk_light_03",
+   "room": "archive",
+   "kind": "light",
+   "position": [
+    -14.9,
+    3.82,
+    -19.1
+   ],
+   "facing": [
+    0,
+    -1.0,
+    0.0
+   ],
+   "note": "pendant from joist"
+  },
+  {
+   "name": "mk_light_04",
+   "room": "archive",
+   "kind": "light",
+   "position": [
+    -11.9,
+    3.82,
+    -19.1
+   ],
+   "facing": [
+    0,
+    -1.0,
+    0.0
+   ],
+   "note": "pendant from joist"
+  },
+  {
+   "name": "mk_hide_01",
+   "room": "archive",
+   "kind": "hide",
+   "position": [
+    -21.8,
+    0.0,
+    -14.6
+   ],
+   "facing": [
+    1,
+    0.0,
+    -1.0
+   ],
+   "note": "corner under the duct"
+  },
+  {
+   "name": "mk_puddle_01",
+   "room": "archive",
+   "kind": "puddle",
+   "position": [
+    -18.1,
+    0.0,
+    -23.2
+   ],
+   "radius": 0.8
+  }
+ ],
+ "free_floor_zones": [
+  {
+   "name": "stacks",
+   "x": [
+    -21.9,
+    -13.2
+   ],
+   "z": [
+    -23.0,
+    -14.9
+   ],
+   "floor": 0,
+   "note": "shelving rows along y, aisles >= 1.1 m"
+  },
+  {
+   "name": "desk_by_door",
+   "x": [
+    -12.9,
+    -10.9
+   ],
+   "z": [
+    -23.2,
+    -20.4
+   ],
+   "floor": 0,
+   "note": "reading table"
+  },
+  {
+   "name": "door_lane",
+   "x": [
+    -12.4,
+    -10.4
+   ],
+   "z": [
+    -19.8,
+    -18.2
+   ],
+   "floor": 0,
+   "note": "keep clear"
+  }
+ ]
+}

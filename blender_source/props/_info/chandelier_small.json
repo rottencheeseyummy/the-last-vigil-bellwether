@@ -1,0 +1,44 @@
+{
+ "category": "entrance",
+ "mount": "hang",
+ "objects": {
+  "chandelier_small": {
+   "tris": 10832,
+   "materials": [
+    "iron_black",
+    "brass_aged",
+    "wax",
+    "bulb_warm"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   -0.895,
+   -0.0
+  ]
+ },
+ "size_m": {
+  "width_x": 0.873,
+  "height_y": 1.225,
+  "depth_z": 0.914
+ },
+ "aabb_godot": {
+  "min": [
+   -0.394,
+   -1.225,
+   -0.457
+  ],
+  "max": [
+   0.479,
+   0.0,
+   0.457
+  ]
+ },
+ "triangles": 10832,
+ "collision": false,
+ "notes": {
+  "drop_m": 1.23
+ }
+}

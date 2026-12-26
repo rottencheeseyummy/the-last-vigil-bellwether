@@ -1,0 +1,73 @@
+{
+ "category": "entrance",
+ "mount": "wall",
+ "objects": {
+  "candle_wall_ledge": {
+   "tris": 3212,
+   "materials": [
+    "stone_carved",
+    "engraving_dark",
+    "wax"
+   ]
+  },
+  "flame": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    -0.0425,
+    0.0612,
+    0.1
+   ]
+  },
+  "flame_2": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0325,
+    0.0207,
+    0.115
+   ]
+  },
+  "flame_3": {
+   "tris": 16,
+   "materials": [
+    "flame"
+   ],
+   "pivot_godot": [
+    0.0575,
+    0.101,
+    0.06
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.13,
+   0.1
+  ]
+ },
+ "size_m": {
+  "width_x": 0.24,
+  "height_y": 0.62,
+  "depth_z": 0.183
+ },
+ "aabb_godot": {
+  "min": [
+   -0.12,
+   -0.3,
+   -0.0
+  ],
+  "max": [
+   0.12,
+   0.32,
+   0.183
+  ]
+ },
+ "triangles": 3260,
+ "collision": false
+}

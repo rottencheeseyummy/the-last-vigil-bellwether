@@ -1,0 +1,42 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "desk_lamp": {
+   "tris": 3540,
+   "materials": [
+    "brass_aged",
+    "metal_painted",
+    "ceramic",
+    "bulb_warm",
+    "iron_black"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.315,
+   0.025
+  ]
+ },
+ "size_m": {
+  "width_x": 0.276,
+  "height_y": 0.424,
+  "depth_z": 0.24
+ },
+ "aabb_godot": {
+  "min": [
+   -0.125,
+   0.0,
+   -0.162
+  ],
+  "max": [
+   0.151,
+   0.424,
+   0.078
+  ]
+ },
+ "triangles": 3540,
+ "collision": false
+}

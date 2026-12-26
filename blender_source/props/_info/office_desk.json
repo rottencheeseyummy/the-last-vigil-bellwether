@@ -1,0 +1,58 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "office_desk": {
+   "tris": 8996,
+   "materials": [
+    "wood_oak",
+    "leather_old",
+    "gold_leaf",
+    "wood_panel",
+    "brass_aged",
+    "engraving_dark"
+   ]
+  },
+  "drawer_locked": {
+   "tris": 1438,
+   "materials": [
+    "wood_oak",
+    "brass_aged",
+    "engraving_dark",
+    "wood_floor"
+   ],
+   "pivot_godot": [
+    0.5175,
+    0.635,
+    0.352
+   ],
+   "motion": "slides along +Z (Godot), travel 0.40 m; hollow tray, top open"
+  }
+ },
+ "markers": {
+  "mk_drawer_item": [
+   0.5175,
+   0.563,
+   0.1
+  ]
+ },
+ "size_m": {
+  "width_x": 1.536,
+  "height_y": 0.775,
+  "depth_z": 0.776
+ },
+ "aabb_godot": {
+  "min": [
+   -0.768,
+   0.0,
+   -0.388
+  ],
+  "max": [
+   0.768,
+   0.775,
+   0.388
+  ]
+ },
+ "triangles": 10434,
+ "collision": true
+}

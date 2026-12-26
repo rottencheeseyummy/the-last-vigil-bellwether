@@ -1,0 +1,44 @@
+{
+ "category": "office",
+ "mount": "wall",
+ "objects": {
+  "key_cabinet": {
+   "tris": 16968,
+   "materials": [
+    "wood_panel",
+    "wood_oak",
+    "brass_aged",
+    "paper_old",
+    "engraving_dark",
+    "iron_rust",
+    "glass_clear"
+   ]
+  }
+ },
+ "markers": {
+  "mk_key": [
+   0.0,
+   0.097,
+   0.034
+  ]
+ },
+ "size_m": {
+  "width_x": 0.668,
+  "height_y": 0.616,
+  "depth_z": 0.504
+ },
+ "aabb_godot": {
+  "min": [
+   -0.428,
+   -0.3,
+   -0.0
+  ],
+  "max": [
+   0.24,
+   0.316,
+   0.504
+  ]
+ },
+ "triangles": 16968,
+ "collision": true
+}

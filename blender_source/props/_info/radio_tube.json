@@ -1,0 +1,49 @@
+{
+ "category": "office",
+ "mount": "floor",
+ "objects": {
+  "radio_tube": {
+   "tris": 3854,
+   "materials": [
+    "wood_oak",
+    "wood_panel",
+    "velvet_black",
+    "brass_aged",
+    "bulb_warm",
+    "glass_clear",
+    "engraving_dark",
+    "iron_rust",
+    "timber_rot"
+   ]
+  }
+ },
+ "markers": {
+  "mk_light": [
+   0.0,
+   0.135,
+   0.12
+  ]
+ },
+ "size_m": {
+  "width_x": 0.358,
+  "height_y": 0.476,
+  "depth_z": 0.231
+ },
+ "aabb_godot": {
+  "min": [
+   -0.179,
+   0.0,
+   -0.123
+  ],
+  "max": [
+   0.179,
+   0.476,
+   0.107
+  ]
+ },
+ "triangles": 3854,
+ "collision": false,
+ "notes": {
+  "dial": "the dial lamp uses bulb_warm; swap it for a dark material when switched off"
+ }
+}

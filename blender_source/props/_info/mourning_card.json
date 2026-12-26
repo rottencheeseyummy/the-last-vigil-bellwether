@@ -1,0 +1,33 @@
+{
+ "category": "documents",
+ "mount": "floor",
+ "objects": {
+  "mourning_card": {
+   "tris": 1866,
+   "materials": [
+    "paper_old",
+    "engraving_dark"
+   ]
+  }
+ },
+ "markers": {},
+ "size_m": {
+  "width_x": 0.078,
+  "height_y": 0.002,
+  "depth_z": 0.118
+ },
+ "aabb_godot": {
+  "min": [
+   -0.039,
+   0.0,
+   -0.059
+  ],
+  "max": [
+   0.039,
+   0.002,
+   0.059
+  ]
+ },
+ "triangles": 1866,
+ "collision": false
+}

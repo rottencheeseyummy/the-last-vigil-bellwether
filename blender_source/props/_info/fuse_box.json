@@ -1,0 +1,117 @@
+{
+ "category": "maintenance",
+ "mount": "wall",
+ "objects": {
+  "fuse_box": {
+   "tris": 5548,
+   "materials": [
+    "metal_painted",
+    "slate_ancient",
+    "brass_aged",
+    "engraving_dark",
+    "ceramic",
+    "glass_clear",
+    "paper_old",
+    "carpet_runner",
+    "rope",
+    "iron_rust"
+   ]
+  },
+  "lever_1": {
+   "tris": 566,
+   "materials": [
+    "brass_aged",
+    "wood_panel",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    -0.135,
+    0.085,
+    0.06
+   ],
+   "motion": "closed (ON) as modelled; opens by rotating about local X (Godot) by up to +75 degrees (handle swings out towards +Z and down)"
+  },
+  "lever_2": {
+   "tris": 566,
+   "materials": [
+    "brass_aged",
+    "wood_panel",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    -0.045,
+    0.085,
+    0.06
+   ],
+   "motion": "closed (ON) as modelled; opens by rotating about local X (Godot) by up to +75 degrees (handle swings out towards +Z and down)"
+  },
+  "lever_3": {
+   "tris": 566,
+   "materials": [
+    "brass_aged",
+    "wood_panel",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.045,
+    0.085,
+    0.06
+   ],
+   "motion": "closed (ON) as modelled; opens by rotating about local X (Godot) by up to +75 degrees (handle swings out towards +Z and down)"
+  },
+  "lever_4": {
+   "tris": 566,
+   "materials": [
+    "brass_aged",
+    "wood_panel",
+    "iron_black"
+   ],
+   "pivot_godot": [
+    0.135,
+    0.085,
+    0.06
+   ],
+   "motion": "closed (ON) as modelled; opens by rotating about local X (Godot) by up to +75 degrees (handle swings out towards +Z and down)"
+  },
+  "door": {
+   "tris": 440,
+   "materials": [
+    "metal_painted",
+    "brass_aged",
+    "engraving_dark"
+   ],
+   "pivot_godot": [
+    -0.23,
+    0.0,
+    0.152
+   ],
+   "motion": "hinge on the left edge, rotates about local Y (Godot); negative angle opens; closed as modelled"
+  }
+ },
+ "markers": {
+  "mk_sparks": [
+   0.045,
+   0.15,
+   0.08
+  ]
+ },
+ "size_m": {
+  "width_x": 0.473,
+  "height_y": 0.842,
+  "depth_z": 0.174
+ },
+ "aabb_godot": {
+  "min": [
+   -0.241,
+   -0.312,
+   -0.0
+  ],
+  "max": [
+   0.232,
+   0.53,
+   0.174
+  ]
+ },
+ "triangles": 8252,
+ "collision": true
+}
